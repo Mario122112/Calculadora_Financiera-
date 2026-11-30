@@ -11,6 +11,141 @@ export interface GuideSeoData {
 
 export const GUIDE_SEO_DATA: readonly GuideSeoData[] = [
   {
+    "slug": "amortizar-anticipadamente-prestamo-personal",
+    "title": "Amortizar antes un préstamo personal: ahorro, comisión y pasos",
+    "summary": "Qué significa devolver antes un préstamo personal, qué conceptos pedir a la entidad y cómo valorar el ahorro frente a la liquidez.",
+    "author": "Mario Galindo",
+    "updatedAt": "30 de noviembre de 2026",
+    "publishedAtIso": "2026-11-30",
+    "updatedAtIso": "2026-11-30",
+    "faqs": [
+      {
+        "question": "¿Puedo devolver un préstamo personal antes de tiempo?",
+        "answer": "En los créditos al consumo sujetos a su normativa existe el derecho al reembolso anticipado total o parcial. Comprueba el tipo de contrato, sus condiciones y cualquier excepción aplicable."
+      },
+      {
+        "question": "¿La amortización anticipada siempre tiene una comisión?",
+        "answer": "No necesariamente. Puede existir una compensación en ciertos casos, dentro de los límites legales aplicables al contrato y según sus condiciones. Solicita a la entidad el desglose por escrito."
+      },
+      {
+        "question": "¿Qué ocurre con los intereses futuros al amortizar?",
+        "answer": "El reembolso anticipado puede dar derecho a una reducción del coste total del crédito por el periodo que deja de transcurrir. La entidad debe calcular el importe de acuerdo con el contrato y las normas aplicables."
+      },
+      {
+        "question": "¿La calculadora de CuentaClara estima una cancelación anticipada?",
+        "answer": "No. La calculadora compara cuota y coste del préstamo según sus entradas, pero no incorpora un pago extraordinario ni calcula el saldo de cancelación de una entidad."
+      }
+    ]
+  },
+  {
+    "slug": "amortizar-hipoteca-reducir-cuota-o-plazo",
+    "title": "Amortizar antes una hipoteca: ¿reducir cuota o acortar el plazo?",
+    "summary": "Compara qué cambia al devolver capital antes de tiempo y qué revisar antes de elegir entre pagar menos al mes o terminar antes.",
+    "author": "Mario Galindo",
+    "updatedAt": "30 de noviembre de 2026",
+    "publishedAtIso": "2026-11-30",
+    "updatedAtIso": "2026-11-30",
+    "faqs": [
+      {
+        "question": "¿Reducir el plazo siempre ahorra más intereses?",
+        "answer": "Si se amortiza el mismo capital en la misma fecha y se mantienen iguales el tipo y las demás condiciones, acortar el plazo suele reducir más los intereses futuros que bajar la cuota. El resultado real depende del contrato, de posibles compensaciones y del calendario."
+      },
+      {
+        "question": "¿Se puede elegir entre reducir cuota y reducir plazo?",
+        "answer": "Depende de las condiciones del préstamo y del procedimiento de la entidad. Solicita por escrito las alternativas disponibles y el nuevo cuadro de amortización antes de dar instrucciones."
+      },
+      {
+        "question": "¿Hay comisión por amortizar anticipadamente?",
+        "answer": "Puede existir una compensación dentro de los límites legales aplicables al contrato. La fecha de firma, el tipo de interés, las condiciones pactadas y las normas transitorias pueden cambiar el tratamiento."
+      },
+      {
+        "question": "¿La calculadora de hipoteca de CuentaClara calcula una amortización parcial?",
+        "answer": "No. Calcula un escenario de cuota hipotecaria con sus parámetros básicos, pero no incorpora pagos extraordinarios ni recalcula automáticamente el plazo o la cuota tras una amortización parcial."
+      }
+    ]
+  },
+  {
+    "slug": "calcular-pension-jubilacion-que-datos-revisar",
+    "title": "Cómo estimar tu pensión de jubilación: edad, cotización y bases",
+    "summary": "Entiende qué datos influyen en una estimación de pensión y cómo contrastarla con el simulador oficial de la Seguridad Social.",
+    "author": "Mario Galindo",
+    "updatedAt": "30 de noviembre de 2026",
+    "publishedAtIso": "2026-11-30",
+    "updatedAtIso": "2026-11-30",
+    "faqs": [
+      {
+        "question": "¿La pensión depende solo de los años cotizados?",
+        "answer": "No. También pueden influir las bases de cotización, la edad de jubilación, el régimen aplicable y las reglas vigentes. La situación personal puede introducir otros factores."
+      },
+      {
+        "question": "¿La calculadora de CuentaClara ofrece una cuantía oficial?",
+        "answer": "No. Es una proyección orientativa basada en los datos introducidos. La resolución corresponde a la Seguridad Social después de comprobar el historial y aplicar la normativa vigente."
+      },
+      {
+        "question": "¿Dónde puedo consultar mi historial y hacer una estimación oficial?",
+        "answer": "La Seguridad Social ofrece un simulador de jubilación y servicios para consultar la información disponible. Accede a los servicios oficiales y comprueba que los periodos y bases reflejan tu trayectoria."
+      },
+      {
+        "question": "¿Una estimación hecha hoy seguirá siendo válida dentro de varios años?",
+        "answer": "No necesariamente. Pueden cambiar tu carrera de cotización, la fecha de jubilación, tus bases o la legislación. Conviene actualizar la simulación cuando cambie alguno de esos datos."
+      }
+    ]
+  },
+  {
+    "slug": "gastos-comprar-vivienda-ahorro-inicial",
+    "title": "Cuánto dinero necesitas para comprar una vivienda: entrada y gastos",
+    "summary": "Separa la parte no financiada del precio, los impuestos y los gastos de compra para calcular cuánto ahorro inicial necesitarías.",
+    "author": "Mario Galindo",
+    "updatedAt": "30 de noviembre de 2026",
+    "publishedAtIso": "2026-11-30",
+    "updatedAtIso": "2026-11-30",
+    "faqs": [
+      {
+        "question": "¿El banco siempre financia el 80 % del precio de compra?",
+        "answer": "No. El porcentaje depende de la entidad, de la operación, de la tasación y de la solvencia de quien solicita la hipoteca. El 80 % es solo una hipótesis habitual para hacer una primera simulación, no una oferta ni un derecho."
+      },
+      {
+        "question": "¿El ITP es igual en toda España?",
+        "answer": "No. En las viviendas usadas, el tipo y las posibles bonificaciones dependen de la comunidad autónoma y de las circunstancias de la persona compradora. Comprueba la normativa y los requisitos oficiales aplicables a tu caso."
+      },
+      {
+        "question": "¿Quién paga los gastos de formalizar la hipoteca?",
+        "answer": "Para los préstamos sujetos a la Ley 5/2019, el banco asume notaría de la escritura del préstamo, registro, gestoría e impuestos de formalización; la persona prestataria paga la tasación y las copias que solicite. Esto no determina quién paga los gastos de la compraventa."
+      },
+      {
+        "question": "¿La calculadora de hipoteca estima el ahorro inicial completo?",
+        "answer": "No. Sirve para explorar la cuota de un préstamo hipotético. No calcula impuestos de compraventa, notaría, registro, mudanza, reformas ni otros gastos iniciales."
+      }
+    ]
+  },
+  {
+    "slug": "rentabilidad-real-ahorro-inflacion-costes",
+    "title": "Rentabilidad real del ahorro: inflación, impuestos y comisiones",
+    "summary": "Aprende a distinguir el crecimiento nominal del poder adquisitivo y a comparar escenarios después de inflación y costes.",
+    "author": "Mario Galindo",
+    "updatedAt": "30 de noviembre de 2026",
+    "publishedAtIso": "2026-11-30",
+    "updatedAtIso": "2026-11-30",
+    "faqs": [
+      {
+        "question": "¿Rentabilidad nominal y rentabilidad real son lo mismo?",
+        "answer": "No. La rentabilidad nominal mide el cambio en euros; la real descuenta el efecto de la inflación sobre el poder adquisitivo. También habría que considerar impuestos y costes para aproximar el resultado neto."
+      },
+      {
+        "question": "¿Basta con restar la inflación a la rentabilidad?",
+        "answer": "Es una aproximación. Si se comparan tasas anuales, la relación exacta antes de impuestos y costes es (1 + rentabilidad nominal) / (1 + inflación) - 1."
+      },
+      {
+        "question": "¿La calculadora de interés compuesto de CuentaClara descuenta inflación?",
+        "answer": "No. Proyecta importes nominales con la hipótesis constante que introduzcas y no descuenta inflación, impuestos ni comisiones."
+      },
+      {
+        "question": "¿La inflación personal es igual al IPC?",
+        "answer": "No necesariamente. El IPC mide la evolución de una cesta representativa; el efecto en cada hogar depende de sus propios gastos y de cuánto cambien sus precios."
+      }
+    ]
+  },
+  {
     "slug": "cuanto-crece-ahorro-aportaciones-mensuales",
     "title": "Cuánto crece tu ahorro con aportaciones mensuales: tabla a 10, 20 y 30 años",
     "summary": "Compara 27 escenarios hipotéticos de ahorro mensual y descubre cómo influyen el tiempo, las aportaciones y la rentabilidad.",

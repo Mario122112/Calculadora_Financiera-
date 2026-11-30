@@ -17,6 +17,586 @@ export interface GuideArticle {
 
 export const GUIDE_ARTICLES: readonly GuideArticle[] = [
   {
+    "slug": "amortizar-anticipadamente-prestamo-personal",
+    "title": "Amortizar antes un préstamo personal: ahorro, comisión y pasos",
+    "summary": "Qué significa devolver antes un préstamo personal, qué conceptos pedir a la entidad y cómo valorar el ahorro frente a la liquidez.",
+    "author": "Mario Galindo",
+    "publishedAt": "30 de noviembre de 2026",
+    "updatedAt": "30 de noviembre de 2026",
+    "publishedAtIso": "2026-11-30",
+    "updatedAtIso": "2026-11-30",
+    "leadHtml": "<p>Amortizar anticipadamente un préstamo personal consiste en devolver antes de la fecha prevista una parte o todo el capital que queda por pagar. Puede reducir intereses y otros costes asociados al tiempo pendiente, pero el ahorro real depende del contrato, del día del pago y de la compensación que pueda aplicarse. Antes de transferir dinero, pide a la entidad una liquidación detallada y compara el resultado con el valor de conservar ese ahorro disponible.</p>\n<blockquote>\n<p><strong>Orientación general:</strong> esta guía no sustituye las condiciones de tu contrato ni una liquidación oficial de la entidad.</p>\n</blockquote>\n",
+    "sections": [
+      {
+        "id": "reembolso-parcial-y-cancelacion-total",
+        "title": "Reembolso parcial y cancelación total",
+        "html": "<p>Con un <strong>reembolso parcial</strong>, devuelves una parte del saldo pendiente. La entidad recalcula el préstamo conforme a sus condiciones: puede reducir la cuota, acortar el plazo u ofrecer otra forma de ajuste prevista en el contrato. No supongas que podrás escoger libremente; pide por escrito qué alternativas se aplican y cómo se calcularía cada una.</p>\n<p>Con un <strong>reembolso total</strong>, pagas el importe necesario para liquidar el préstamo en una fecha concreta. Esa cifra puede incluir capital pendiente y los importes que correspondan hasta la fecha efectiva, además de una compensación si legalmente procede y está prevista. No uses el saldo que aparece en una aplicación como cifra definitiva sin confirmar que contempla la fecha de pago.</p>\n<p>El derecho al reembolso anticipado y sus efectos dependen del tipo de crédito y de la legislación aplicable. La Ley de contratos de crédito al consumo regula ciertos contratos con consumidores, pero puede haber exclusiones o reglas específicas. Comprueba qué documento firmaste, quién es la entidad prestamista, si el préstamo está sujeto a esa norma y qué condiciones establece.</p>\n"
+      },
+      {
+        "id": "que-costes-pueden-reducirse-y-cuales-revisar",
+        "title": "Qué costes pueden reducirse y cuáles revisar",
+        "html": "<p>Cuando se devuelve el crédito antes de que termine el plazo, puede corresponder una reducción del coste total por los intereses y costes asociados al periodo que ya no transcurrirá. El Banco de España explica que esta reducción debe examinarse conforme a las condiciones y normas aplicables; no equivale a recuperar automáticamente todos los importes pagados desde el inicio.</p>\n<p>El contrato puede prever una compensación por reembolso anticipado en ciertas condiciones. En créditos al consumo a tipo fijo, la norma establece límites que dependen del tiempo que quedaba, además de las condiciones y excepciones legales. No traslades una cifra genérica a tu préstamo: confirma con la entidad cómo calcula la compensación, qué importe amortizas y qué regla aplica.</p>\n<p>Revisa también si existen costes relacionados con productos accesorios, seguros, descuentos u otros servicios contratados junto al préstamo. Por ejemplo, un descuento promocional ligado a financiar una compra puede tener condiciones propias si se cancela el crédito antes. No des por hecho que cualquier seguro se devuelve automáticamente ni que todas las comisiones se tratan igual: solicita el desglose y consulta las cláusulas de cada contrato.</p>\n<p>Al comparar el coste, separa:</p>\n<ul>\n<li>el capital pendiente que se devuelve;</li>\n<li>los intereses y costes futuros que podrían dejar de aplicarse;</li>\n<li>la compensación por reembolso, si corresponde;</li>\n<li>los importes vencidos o generados hasta la fecha de pago;</li>\n<li>los posibles efectos sobre productos o descuentos vinculados.</li>\n</ul>\n<p>El coste de cancelar no es necesariamente una comisión única, y el ahorro no equivale al total de intereses que figuraba en el calendario original. Algunos intereses ya se han generado y pagado; la comparación relevante se centra en los costes que aún podrían devengarse y en el coste de hacer el reembolso.</p>\n"
+      },
+      {
+        "id": "como-pedir-una-liquidacion-que-se-pueda-comparar",
+        "title": "Cómo pedir una liquidación que se pueda comparar",
+        "html": "<p>Contacta con la entidad antes de efectuar el pago y pide una propuesta para una fecha concreta. Solicita que identifique el capital pendiente, el interés calculado hasta esa fecha, la posible compensación, los costes que se reducen y el total que debes abonar. Si planteas una amortización parcial, pide escenarios para reducir la cuota y para acortar el plazo, cuando ambas opciones estén disponibles.</p>\n<p>Compara cada propuesta con el calendario que se aplicaría si mantuvieras el préstamo. Comprueba que las cifras usan la misma fecha y que el importe destinado a amortizar coincide. Si la cuota o el plazo cambian por contrato, pide el nuevo cuadro de pagos. La entidad debe explicar los conceptos; si no entiendes una línea, solicita la cláusula y el cálculo que la sustentan.</p>\n<table>\n<thead>\n<tr>\n<th>Concepto</th>\n<th>Qué confirmar con la entidad</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Fecha de amortización</td>\n<td>Día en que se recibiría y aplicaría el pago</td>\n</tr>\n<tr>\n<td>Capital pendiente</td>\n<td>Saldo a devolver en esa fecha</td>\n</tr>\n<tr>\n<td>Intereses hasta el pago</td>\n<td>Importe generado desde la última cuota</td>\n</tr>\n<tr>\n<td>Coste evitado</td>\n<td>Intereses y costes del periodo que deja de transcurrir</td>\n</tr>\n<tr>\n<td>Compensación</td>\n<td>Cláusula, norma, porcentaje o método utilizado</td>\n</tr>\n<tr>\n<td>Nuevo calendario</td>\n<td>Cuota y plazo tras un reembolso parcial</td>\n</tr>\n<tr>\n<td>Productos vinculados</td>\n<td>Cambios en seguros, descuentos o servicios asociados</td>\n</tr>\n</tbody></table>\n<p>Guarda la respuesta, el justificante del pago y el cuadro actualizado. Si la entidad indica que el importe depende de una fecha de cargo, no transfieras una cifra calculada para otro día sin confirmarla de nuevo. Los intereses diarios o el calendario de cuotas pueden alterar la liquidación.</p>\n"
+      },
+      {
+        "id": "un-ejemplo-conceptual-de-comparacion",
+        "title": "Un ejemplo conceptual de comparación",
+        "html": "<p>Imagina que quedan 24 cuotas de un préstamo y tienes una cantidad disponible para amortizar una parte. Pide tres cifras: cuánto ahorrarías en intereses y costes futuros manteniendo las cuotas, cuánto cambiaría el resultado al reducir la cuota y cuánto al acortar el plazo. Resta en cada escenario la compensación aplicable y cualquier coste adicional.</p>\n<p>No basta con comparar el total de intereses de la oferta original contra el importe de una amortización. El calendario ya ha avanzado, por lo que parte de esos intereses puede haberse pagado. La comparación debe partir del saldo y fecha actuales. Además, si reducir la cuota deja más dinero mensual disponible, ese flujo puede ser importante para tu presupuesto, aunque el ahorro total de intereses sea menor que en un escenario de plazo más corto.</p>\n<p>El ejemplo no necesita asumir una cifra fija de ahorro para ser útil: la entidad tiene los datos contractuales y puede calcular el importe. Si una herramienta independiente muestra otro resultado, compara sus entradas: capital pendiente, TIN, periodicidad, plazo restante, fecha del pago y comisiones. Una diferencia de supuestos puede explicar un resultado distinto sin que ninguna cifra sea una liquidación oficial.</p>\n"
+      },
+      {
+        "id": "ahorro-disponible-o-devolucion-de-deuda",
+        "title": "Ahorro disponible o devolución de deuda",
+        "html": "<p>Un reembolso puede reducir el coste del préstamo, pero utiliza dinero que deja de estar disponible para emergencias. Antes de amortizar, piensa en gastos previsibles, ingresos variables, otras deudas y el saldo que conservarías. Si te quedas sin liquidez, podrías necesitar crédito de nuevo ante una reparación, una pérdida de ingresos o un gasto familiar.</p>\n<p>Si tienes más de una deuda, compara sus costes y condiciones, incluyendo comisiones, tipos, plazos y consecuencias de retrasarte. No ordenes los pagos únicamente por el saldo más pequeño o por el tipo nominal. La TAE puede ayudar a comparar costes bajo supuestos definidos, pero la decisión también depende de la disponibilidad del dinero y de la estabilidad de tus ingresos.</p>\n<p>No compares automáticamente el interés del préstamo con una rentabilidad de ahorro o inversión esperada como si ambas cifras fueran seguras y equivalentes. Considera impuestos, comisiones, riesgo, liquidez y la posibilidad de que el rendimiento cambie. La cancelación anticipada suele eliminar parte de un coste futuro previsto, mientras que una rentabilidad futura no está necesariamente garantizada.</p>\n"
+      },
+      {
+        "id": "la-calculadora-y-sus-limites",
+        "title": "La calculadora y sus límites",
+        "html": "<p>La <a href=\"/calculadora-prestamo-personal/\">calculadora de préstamo personal</a> permite explorar la cuota, los intereses, comisiones introducidas y el coste total de un préstamo bajo los supuestos que se faciliten. No consulta el contrato de un usuario, no conoce el saldo pendiente actualizado y no genera una liquidación de cancelación anticipada.</p>\n<p>Para usarla como apoyo, introduce el capital, el plazo y el tipo de la oferta y verifica que entiendes qué conceptos incluye el resultado. Después, pide a la entidad el escenario de reembolso y compáralos sin mezclar cifras brutas y netas. Si el préstamo tiene tipo variable, seguro asociado, promoción comercial o una estructura distinta de cuotas, puede que la calculadora básica no refleje todo el coste.</p>\n<p>La guía de <a href=\"/guias/tin-tae-comisiones-prestamo-personal/\">TIN, comisiones y TAE</a> explica cómo distinguir algunos conceptos del préstamo. Para el reembolso anticipado, prevalecen las condiciones y normas aplicables a tu contrato, así que la lectura de la documentación y la respuesta escrita de la entidad son esenciales.</p>\n"
+      },
+      {
+        "id": "pasos-antes-de-cancelar-o-amortizar",
+        "title": "Pasos antes de cancelar o amortizar",
+        "html": "<ol>\n<li><strong>Lee el contrato</strong> y localiza las cláusulas sobre reembolso parcial o total, comisiones, productos asociados y notificación.</li>\n<li><strong>Pide el importe para una fecha concreta</strong> y un desglose de capital, intereses, costes evitados y compensación.</li>\n<li><strong>Compara alternativas</strong> con la misma cantidad: conservar el calendario, reducir cuota o acortar plazo, si están disponibles.</li>\n<li><strong>Evalúa tu liquidez</strong> después del pago y otros compromisos financieros.</li>\n<li><strong>Solicita instrucciones de pago</strong> y confirma cuándo quedará aplicado el reembolso.</li>\n<li><strong>Guarda la documentación</strong> y revisa que el saldo o el préstamo aparecen actualizados.</li>\n</ol>\n<p>Si crees que la liquidación no respeta el contrato o la normativa, presenta una reclamación ante el servicio de atención al cliente de la entidad y conserva la respuesta. El Banco de España ofrece información sobre los canales de reclamación y el alcance de sus actuaciones. Una consulta o cálculo general no sustituye la revisión jurídica de un contrato discutido.</p>\n<h3>Sobre el autor</h3>\n<blockquote>\n<p><strong>Sobre el autor:</strong> CuentaClara es un proyecto de Mario Galindo, que vive en Murcia, España. Para contactar, proponer una corrección o enviar una sugerencia, escribe a <a href=\"mailto:cuentaclaracalc@gmail.com\">cuentaclaracalc@gmail.com</a>.</p>\n</blockquote>\n<p><strong>Datos revisados: 30 de noviembre de 2026.</strong></p>\n"
+      }
+    ],
+    "headings": [
+      {
+        "id": "reembolso-parcial-y-cancelacion-total",
+        "title": "Reembolso parcial y cancelación total"
+      },
+      {
+        "id": "que-costes-pueden-reducirse-y-cuales-revisar",
+        "title": "Qué costes pueden reducirse y cuáles revisar"
+      },
+      {
+        "id": "como-pedir-una-liquidacion-que-se-pueda-comparar",
+        "title": "Cómo pedir una liquidación que se pueda comparar"
+      },
+      {
+        "id": "un-ejemplo-conceptual-de-comparacion",
+        "title": "Un ejemplo conceptual de comparación"
+      },
+      {
+        "id": "ahorro-disponible-o-devolucion-de-deuda",
+        "title": "Ahorro disponible o devolución de deuda"
+      },
+      {
+        "id": "la-calculadora-y-sus-limites",
+        "title": "La calculadora y sus límites"
+      },
+      {
+        "id": "pasos-antes-de-cancelar-o-amortizar",
+        "title": "Pasos antes de cancelar o amortizar"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "¿Puedo devolver un préstamo personal antes de tiempo?",
+        "answer": "En los créditos al consumo sujetos a su normativa existe el derecho al reembolso anticipado total o parcial. Comprueba el tipo de contrato, sus condiciones y cualquier excepción aplicable."
+      },
+      {
+        "question": "¿La amortización anticipada siempre tiene una comisión?",
+        "answer": "No necesariamente. Puede existir una compensación en ciertos casos, dentro de los límites legales aplicables al contrato y según sus condiciones. Solicita a la entidad el desglose por escrito."
+      },
+      {
+        "question": "¿Qué ocurre con los intereses futuros al amortizar?",
+        "answer": "El reembolso anticipado puede dar derecho a una reducción del coste total del crédito por el periodo que deja de transcurrir. La entidad debe calcular el importe de acuerdo con el contrato y las normas aplicables."
+      },
+      {
+        "question": "¿La calculadora de CuentaClara estima una cancelación anticipada?",
+        "answer": "No. La calculadora compara cuota y coste del préstamo según sus entradas, pero no incorpora un pago extraordinario ni calcula el saldo de cancelación de una entidad."
+      }
+    ],
+    "relatedCalculators": [
+      {
+        "label": "Calculadora de préstamo personal",
+        "url": "/calculadora-prestamo-personal/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Banco de España: amortización anticipada de un crédito al consumo",
+        "url": "https://clientebancario.bde.es/pcb/es/blog/amortizacion-anticipada-de-un-credito-al-consumo-que-derechos-te-asisten.html"
+      },
+      {
+        "label": "BOE: Ley 16/2011, de contratos de crédito al consumo",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2011-10970"
+      },
+      {
+        "label": "Banco de España: TIN, TAE y coste de los préstamos",
+        "url": "https://clientebancario.bde.es/pcb/es/menu-horizontal/productosservici/financiacion/prestamos-personales/guia-textual/antes-de-contratar/TAE.html"
+      }
+    ]
+  },
+  {
+    "slug": "amortizar-hipoteca-reducir-cuota-o-plazo",
+    "title": "Amortizar antes una hipoteca: ¿reducir cuota o acortar el plazo?",
+    "summary": "Compara qué cambia al devolver capital antes de tiempo y qué revisar antes de elegir entre pagar menos al mes o terminar antes.",
+    "author": "Mario Galindo",
+    "publishedAt": "30 de noviembre de 2026",
+    "updatedAt": "30 de noviembre de 2026",
+    "publishedAtIso": "2026-11-30",
+    "updatedAtIso": "2026-11-30",
+    "leadHtml": "<p>Amortizar anticipadamente una hipoteca significa devolver parte del capital antes de las fechas previstas en el calendario del préstamo. Tras una amortización parcial, algunas entidades permiten aplicar el pago a reducir la cuota mensual o a acortar el plazo pendiente; la opción disponible y la forma de tramitarla dependen del contrato. Una no es mejor para todas las personas: una reduce más la obligación mensual, mientras que la otra suele mantener el esfuerzo de pago y terminar antes.</p>\n<blockquote>\n<p><strong>Estimación orientativa:</strong> el resultado depende de las condiciones de tu contrato, del tipo y de la fecha exacta del pago. Esta guía no recomienda una decisión individual.</p>\n</blockquote>\n",
+    "sections": [
+      {
+        "id": "que-ocurre-cuando-devuelves-capital-antes-de-tiempo",
+        "title": "Qué ocurre cuando devuelves capital antes de tiempo",
+        "html": "<p>En cada cuota ordinaria se pagan intereses sobre el capital pendiente y se devuelve una parte de ese capital. Si haces un pago extraordinario, el saldo de deuda baja antes de lo previsto. Desde ese momento, los intereses futuros se calculan sobre un saldo menor, según el calendario y las condiciones de la hipoteca.</p>\n<p>El efecto no equivale a restar directamente el importe extraordinario del total de intereses que aparece en una oferta. El banco debe rehacer el cuadro teniendo en cuenta la fecha efectiva del abono, el capital pendiente, el tipo aplicable, el plazo que queda, la modalidad de amortización y cualquier compensación que corresponda. Si el interés puede revisarse, la trayectoria futura tampoco es necesariamente constante.</p>\n<p>Una <strong>amortización parcial</strong> devuelve solo una parte del saldo. Una <strong>cancelación total</strong> liquida todo el capital pendiente, además de los importes que procedan en la fecha de pago. Si se cancela totalmente, confirma también qué trámites hacen falta para dejar constancia registral de la extinción de la garantía, si corresponde. Una cifra aproximada obtenida con una calculadora no sustituye la liquidación de la entidad.</p>\n"
+      },
+      {
+        "id": "reducir-cuota-mas-margen-en-el-presupuesto-mensual",
+        "title": "Reducir cuota: más margen en el presupuesto mensual",
+        "html": "<p>Si el pago extraordinario se usa para reducir la cuota, la deuda baja, pero se conserva aproximadamente la fecha de finalización prevista, salvo otras modificaciones contractuales. Al repartir el saldo restante en cuotas similares durante el plazo que queda, el pago mensual puede disminuir.</p>\n<p>Esta alternativa puede ser relevante si tu prioridad es liberar parte del ingreso mensual, mejorar tu margen ante gastos variables o reducir el riesgo de que la cuota resulte difícil de sostener. El efecto exacto dependerá de cuánto amortices, del saldo, del tiempo restante y del tipo aplicado. Si la hipoteca es variable, una futura revisión del interés puede cambiar la cuota incluso después del recálculo.</p>\n<p>Pagar menos cada mes no significa que la operación deje de tener coste ni garantiza que el presupuesto total mejore en todas las circunstancias. Considera el ahorro de intereses futuro, la posible compensación, el dinero que dejas de tener disponible y otras obligaciones económicas. Si la cuota ya es cómoda, quizá valore más el ahorro total; si está ajustada, la liquidez mensual puede tener mayor importancia para tu planificación.</p>\n"
+      },
+      {
+        "id": "acortar-el-plazo-terminar-antes",
+        "title": "Acortar el plazo: terminar antes",
+        "html": "<p>Si se mantiene una cuota parecida y se reduce el número de pagos pendientes, la hipoteca puede terminar antes. En un préstamo con un tipo constante, un calendario que conserva una cuota más alta sobre un saldo reducido suele generar menos intereses futuros que otro que extiende el pago durante más tiempo. No obstante, la ventaja neta se calcula después de tener en cuenta el coste de amortizar y las condiciones concretas.</p>\n<p>Acortar el plazo mantiene una obligación mensual más alta que reducir la cuota. Antes de elegirlo, comprueba que podrás seguir atendiendo esa cuota si disminuyen tus ingresos o aparecen otros gastos. El ahorro de intereses teórico no compensa automáticamente el riesgo de quedarte sin margen o sin ahorros accesibles.</p>\n<p>El plazo más corto también puede modificar cómo distribuyes tus metas: ahorro para emergencias, gastos familiares, reformas u otras deudas. No existe una regla universal que indique que todo excedente deba dirigirse a la hipoteca. Si mantienes otros préstamos con costes mayores, compara sus condiciones con las de la hipoteca y calcula el impacto completo, sin asumir que una prioridad es siempre la adecuada.</p>\n"
+      },
+      {
+        "id": "como-comparar-las-dos-opciones-sin-mezclar-supuestos",
+        "title": "Cómo comparar las dos opciones sin mezclar supuestos",
+        "html": "<p>Pide a la entidad dos simulaciones para la misma fecha y el mismo importe de amortización. Comprueba que ambas incluyen el saldo pendiente en esa fecha, el interés aplicable, el coste o compensación por reembolso, la cuota nueva, la fecha final y el total de intereses futuros. Si hay comisiones o bonificaciones que cambian al amortizar, pide que se expliquen de manera separada.</p>\n<table>\n<thead>\n<tr>\n<th>Dato que comparar</th>\n<th>Reducir cuota</th>\n<th>Acortar plazo</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Capital amortizado</td>\n<td>El mismo en ambas simulaciones</td>\n<td>El mismo en ambas simulaciones</td>\n</tr>\n<tr>\n<td>Cuota mensual posterior</td>\n<td>Disminuye, según el nuevo cuadro</td>\n<td>Se mantiene cercana a la previa, según contrato</td>\n</tr>\n<tr>\n<td>Fecha de fin</td>\n<td>Normalmente se conserva el plazo restante</td>\n<td>Se adelanta</td>\n</tr>\n<tr>\n<td>Prioridad que puede atender</td>\n<td>Reducir obligación mensual</td>\n<td>Terminar antes y reducir pagos futuros</td>\n</tr>\n<tr>\n<td>Riesgo presupuestario a vigilar</td>\n<td>Que la reducción sea menor de lo esperado</td>\n<td>Mantener una cuota alta con menos liquidez</td>\n</tr>\n</tbody></table>\n<p>La tabla describe la dirección general, no asegura una cifra. Pide el importe exacto que se aplicará a capital y el total adeudado en cada opción. Distingue los intereses ya pagados —que no se recuperan por amortizar hoy— de los intereses futuros que podrían dejar de generarse. Revisa si la entidad requiere una solicitud formal, un importe mínimo, una fecha concreta o una cuenta de cargo determinada.</p>\n<p>Para que la comparación sea válida, no cambies al mismo tiempo el capital amortizado, el tipo supuesto, el día de pago y las condiciones de la hipoteca. Si la entidad ofrece una novación u otro producto, evalúa esa propuesta como una operación distinta y revisa sus costes, requisitos y consecuencias.</p>\n"
+      },
+      {
+        "id": "comisiones-y-condiciones-legales",
+        "title": "Comisiones y condiciones legales",
+        "html": "<p>El derecho a devolver total o parcialmente una hipoteca y la compensación que puede cobrar la entidad dependen de la legislación aplicable y de lo acordado en el contrato. La regulación varía según la fecha de firma o de ciertas modificaciones, y puede distinguir entre préstamos a tipo fijo o variable y entre amortización parcial o total. También pueden existir límites legales máximos y requisitos para que se aplique una compensación.</p>\n<p>Por eso, no uses un porcentaje encontrado en un artículo genérico como si fuera la comisión de tu hipoteca. Revisa la escritura y la información precontractual, y solicita a la entidad una liquidación por escrito para la fecha en que quieres pagar. Comprueba si la cantidad es una comisión, una compensación por pérdida financiera u otro concepto, y qué norma y cláusula justifican el importe.</p>\n<p>Si hubo una subrogación, novación o cambio de condiciones, confirma qué fecha y régimen se consideran para el cálculo. La página del Banco de España enlazada en las fuentes describe los escenarios y remite a la regulación correspondiente; la Ley 5/2019 puede no ser el único texto relevante para contratos anteriores o situaciones específicas.</p>\n"
+      },
+      {
+        "id": "no-confundas-el-ahorro-con-la-liquidez",
+        "title": "No confundas el ahorro con la liquidez",
+        "html": "<p>Un pago extraordinario reduce el dinero disponible fuera de la vivienda. Una vez amortizado, normalmente no se puede recuperar ese efectivo sin pedir financiación adicional o vender el inmueble. Antes de decidir, revisa cuánto ahorro líquido conservarías y qué gastos previsibles tendrás durante los próximos meses.</p>\n<p>También conviene revisar otros compromisos: tarjetas, préstamos, recibos anuales, gastos de cuidado, reparaciones y cambios de ingresos. Comparar solo el interés hipotecario con una rentabilidad esperada de otra alternativa puede llevar a conclusiones engañosas, porque no necesariamente tienen el mismo riesgo, disponibilidad, impuestos ni costes. No supongas que una rentabilidad futura está garantizada.</p>\n<p>Una comparación personal puede usar tres escenarios: conservar el dinero, amortizar reduciendo cuota y amortizar acortando plazo. En cada uno, anota el saldo líquido restante, el pago mensual, el plazo, la compensación y los intereses futuros estimados. La tabla ayuda a visualizar intercambios, no a decidir por sí sola cuál encaja con tus prioridades.</p>\n"
+      },
+      {
+        "id": "lista-de-comprobacion-antes-de-enviar-el-pago",
+        "title": "Lista de comprobación antes de enviar el pago",
+        "html": "<ul>\n<li><strong>Solicita la liquidación:</strong> pide el capital pendiente y el importe exacto de cancelación o amortización para una fecha concreta.</li>\n<li><strong>Pide ambas opciones:</strong> compara reducción de cuota y de plazo usando la misma cantidad y el mismo día de abono.</li>\n<li><strong>Verifica costes:</strong> revisa contrato, fecha de firma, tipo, comisiones y posibles compensaciones.</li>\n<li><strong>Confirma el trámite:</strong> pregunta cómo notificar el pago, si existe importe mínimo y cuándo se aplicará al saldo.</li>\n<li><strong>Revisa tu colchón:</strong> calcula qué ahorro disponible conservarás después de amortizar.</li>\n<li><strong>Guarda documentos:</strong> conserva la solicitud, el justificante del pago y el nuevo cuadro de amortización.</li>\n</ul>\n<p>La <a href=\"/calculadora-hipoteca/\">calculadora de hipoteca</a> permite estimar cuotas en un escenario básico, pero no modela un pago extraordinario ni la elección entre bajar la cuota o acortar el plazo. Para una decisión concreta, utiliza las simulaciones de la entidad y comprueba que las condiciones están actualizadas. Si tienes dudas sobre la cláusula o la liquidación, solicita una explicación formal antes de autorizar el pago.</p>\n<h3>Sobre el autor</h3>\n<blockquote>\n<p><strong>Sobre el autor:</strong> CuentaClara es un proyecto de Mario Galindo, que vive en Murcia, España. Para contactar, proponer una corrección o enviar una sugerencia, escribe a <a href=\"mailto:cuentaclaracalc@gmail.com\">cuentaclaracalc@gmail.com</a>.</p>\n</blockquote>\n<p><strong>Datos revisados: 30 de noviembre de 2026.</strong></p>\n"
+      }
+    ],
+    "headings": [
+      {
+        "id": "que-ocurre-cuando-devuelves-capital-antes-de-tiempo",
+        "title": "Qué ocurre cuando devuelves capital antes de tiempo"
+      },
+      {
+        "id": "reducir-cuota-mas-margen-en-el-presupuesto-mensual",
+        "title": "Reducir cuota: más margen en el presupuesto mensual"
+      },
+      {
+        "id": "acortar-el-plazo-terminar-antes",
+        "title": "Acortar el plazo: terminar antes"
+      },
+      {
+        "id": "como-comparar-las-dos-opciones-sin-mezclar-supuestos",
+        "title": "Cómo comparar las dos opciones sin mezclar supuestos"
+      },
+      {
+        "id": "comisiones-y-condiciones-legales",
+        "title": "Comisiones y condiciones legales"
+      },
+      {
+        "id": "no-confundas-el-ahorro-con-la-liquidez",
+        "title": "No confundas el ahorro con la liquidez"
+      },
+      {
+        "id": "lista-de-comprobacion-antes-de-enviar-el-pago",
+        "title": "Lista de comprobación antes de enviar el pago"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "¿Reducir el plazo siempre ahorra más intereses?",
+        "answer": "Si se amortiza el mismo capital en la misma fecha y se mantienen iguales el tipo y las demás condiciones, acortar el plazo suele reducir más los intereses futuros que bajar la cuota. El resultado real depende del contrato, de posibles compensaciones y del calendario."
+      },
+      {
+        "question": "¿Se puede elegir entre reducir cuota y reducir plazo?",
+        "answer": "Depende de las condiciones del préstamo y del procedimiento de la entidad. Solicita por escrito las alternativas disponibles y el nuevo cuadro de amortización antes de dar instrucciones."
+      },
+      {
+        "question": "¿Hay comisión por amortizar anticipadamente?",
+        "answer": "Puede existir una compensación dentro de los límites legales aplicables al contrato. La fecha de firma, el tipo de interés, las condiciones pactadas y las normas transitorias pueden cambiar el tratamiento."
+      },
+      {
+        "question": "¿La calculadora de hipoteca de CuentaClara calcula una amortización parcial?",
+        "answer": "No. Calcula un escenario de cuota hipotecaria con sus parámetros básicos, pero no incorpora pagos extraordinarios ni recalcula automáticamente el plazo o la cuota tras una amortización parcial."
+      }
+    ],
+    "relatedCalculators": [
+      {
+        "label": "Calculadora de hipoteca",
+        "url": "/calculadora-hipoteca/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Banco de España: compensación por reembolso o amortización anticipada de una hipoteca",
+        "url": "https://clientebancario.bde.es/pcb/es/menu-horizontal/podemosayudarte/comisiones/comisionesproductosbancarios/compensacion-o-comision-por-reembolso-o-amortizacion-anticipada-total-o-parcial.html"
+      },
+      {
+        "label": "Finanzas para Todos: qué es la amortización anticipada de un préstamo",
+        "url": "https://www.finanzasparatodos.es/que-es-la-amortizacion-anticipada-de-un-prestamo"
+      },
+      {
+        "label": "BOE: Ley 5/2019, reguladora de los contratos de crédito inmobiliario",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2019-3814"
+      }
+    ]
+  },
+  {
+    "slug": "calcular-pension-jubilacion-que-datos-revisar",
+    "title": "Cómo estimar tu pensión de jubilación: edad, cotización y bases",
+    "summary": "Entiende qué datos influyen en una estimación de pensión y cómo contrastarla con el simulador oficial de la Seguridad Social.",
+    "author": "Mario Galindo",
+    "publishedAt": "30 de noviembre de 2026",
+    "updatedAt": "30 de noviembre de 2026",
+    "publishedAtIso": "2026-11-30",
+    "updatedAtIso": "2026-11-30",
+    "leadHtml": "<p>Estimar una pensión de jubilación requiere más que multiplicar los años trabajados por una cantidad fija. El cálculo depende de la edad a la que se acceda a la jubilación, del historial de cotización, de las bases registradas y de las reglas que se apliquen a cada situación. Una calculadora puede ayudar a explorar un escenario, pero no sustituye la consulta del expediente ni la resolución oficial.</p>\n<blockquote>\n<p><strong>Importante:</strong> esta guía ofrece información general. La normativa y las circunstancias personales pueden cambiar el resultado; confirma los datos y la estimación en los servicios de la Seguridad Social.</p>\n</blockquote>\n",
+    "sections": [
+      {
+        "id": "los-datos-principales-que-conviene-reunir",
+        "title": "Los datos principales que conviene reunir",
+        "html": "<p>Antes de introducir cifras, consulta tu <strong>vida laboral</strong> y verifica los periodos que aparecen. Revisa fechas de alta y baja, periodos cotizados y posibles lagunas o interrupciones. El número de años que recuerdas haber trabajado no siempre coincide exactamente con los periodos reconocidos en los registros, y una diferencia puede alterar la proyección.</p>\n<p>Comprueba también las <strong>bases de cotización</strong> que constan para cada periodo relevante. La base no es necesariamente igual al salario neto que recibías; depende del sistema de cotización y de las reglas que se aplicaban en cada momento. Si has trabajado por cuenta ajena y por cuenta propia, cambiado de régimen o tenido periodos en otros países, puede haber datos o reglas adicionales que deban revisarse.</p>\n<p>Anota la <strong>edad actual</strong> y las posibles fechas de jubilación que quieras comparar. No te limites a elegir una fecha sin comprobar si sería ordinaria, anticipada o demorada, ya que cada modalidad puede estar sujeta a condiciones y ajustes distintos. Los requisitos pueden cambiar con el calendario normativo, así que una tabla antigua no siempre describe la situación aplicable al año previsto.</p>\n<p>Por último, reúne información sobre circunstancias que podrían afectar a la prestación: periodos de cuidado, discapacidad, trabajo en actividades con reglas específicas, compatibilidad con otras prestaciones u otros elementos que figuren en tu expediente. No intentes traducir cada situación a una fórmula por tu cuenta; identifica el dato y consulta cómo se trata oficialmente.</p>\n"
+      },
+      {
+        "id": "por-que-importan-tanto-el-historial-como-la-fecha",
+        "title": "Por qué importan tanto el historial como la fecha",
+        "html": "<p>Una estimación proyecta una trayectoria a partir de los datos disponibles y de supuestos sobre lo que ocurrirá hasta la jubilación. Si falta un periodo, una base es incorrecta o se introduce una edad distinta, el resultado puede cambiar. Por eso, la primera tarea es comprobar la calidad de los datos, no buscar una cifra final que parezca exacta.</p>\n<p>La fecha de jubilación también influye porque puede cambiar el número de años cotizados, la edad alcanzada y la regla que determina el acceso o la cuantía. Si comparas dos fechas, conserva los mismos supuestos sobre empleo e ingresos y cambia únicamente la fecha. Después, haz otra comparación con hipótesis distintas de cotización futura. Así podrás ver qué parte de la diferencia procede de cada supuesto.</p>\n<p>No proyectes automáticamente tu salario actual sobre todos los años que faltan. La carrera laboral puede incluir cambios de sueldo, periodos sin cotización o cambios de régimen. Una calculadora sencilla suele trabajar con datos agregados y no reconstruye cada evento de tu vida laboral; para una estimación detallada, el simulador oficial puede incorporar información personal de los registros disponibles.</p>\n"
+      },
+      {
+        "id": "como-usar-una-estimacion-sin-sobreinterpretarla",
+        "title": "Cómo usar una estimación sin sobreinterpretarla",
+        "html": "<p>Una estimación responde a una pregunta condicional: “si los datos y supuestos introducidos fueran correctos, ¿qué importe aproximado resultaría bajo el modelo?”. No garantiza que el importe se conceda, que la normativa futura permanezca igual ni que tu trayectoria laboral se mantenga idéntica.</p>\n<p>Lee las unidades y el periodo del resultado. Comprueba si la cifra se presenta como mensual o anual, bruta o neta, y si corresponde a una fecha específica. No compares dos resultados si uno incluye una hipótesis de cotización futura distinta o se calcula con reglas de otro ejercicio. Si la herramienta no lo aclara, considera que esa limitación debe verificarse antes de tomar decisiones.</p>\n<p>La <a href=\"/calculadora-pension/\">calculadora de pensión</a> permite introducir edad, años cotizados y una base media para obtener una referencia simplificada. Al resumir el historial en pocos datos, no sustituye el cálculo de la Seguridad Social ni incorpora todas las situaciones especiales. Úsala para explorar cómo cambia el resultado al modificar una entrada, no como una notificación oficial sobre derechos adquiridos.</p>\n<p>El simulador oficial de la Seguridad Social es el mejor punto de partida para contrastar una proyección individual, ya que puede apoyarse en la información disponible en los registros y permite explorar fechas futuras. Aun así, revisa los datos que aparecen, corrige errores por los canales establecidos y lee las advertencias del propio servicio. Una herramienta oficial tampoco puede anticipar todas las circunstancias futuras ni reemplaza la resolución administrativa.</p>\n"
+      },
+      {
+        "id": "una-forma-ordenada-de-comparar-escenarios",
+        "title": "Una forma ordenada de comparar escenarios",
+        "html": "<p>Empieza por guardar un <strong>escenario base</strong>: fecha en que realizas la consulta, edad, años y bases que has verificado, fecha de jubilación proyectada y resultado. Anota cualquier dato supuesto en lugar de confirmado. Esta separación evita confundir el expediente actual con una proyección.</p>\n<p>Después, prepara escenarios alternativos que respondan a una pregunta concreta. Por ejemplo, puedes comparar dos fechas de jubilación o modificar un supuesto de continuidad laboral. Cambia una variable por vez y conserva el resto. Si cambias a la vez la fecha, la base futura y los años cotizados, no podrás identificar qué cambio explica la diferencia observada.</p>\n<table>\n<thead>\n<tr>\n<th>Escenario</th>\n<th>Datos que mantener</th>\n<th>Dato que variar</th>\n<th>Qué observar</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Base</td>\n<td>Historial consultado y supuestos actuales</td>\n<td>Ninguno</td>\n<td>Punto de referencia y fecha</td>\n</tr>\n<tr>\n<td>Otra fecha</td>\n<td>Mismos datos actuales</td>\n<td>Fecha estimada de jubilación</td>\n<td>Diferencia de edad y periodo cotizado</td>\n</tr>\n<tr>\n<td>Otra continuidad laboral</td>\n<td>Misma fecha y bases registradas</td>\n<td>Supuesto sobre cotización futura</td>\n<td>Sensibilidad a los años o bases futuros</td>\n</tr>\n<tr>\n<td>Datos corregidos</td>\n<td>Fecha y supuestos iguales</td>\n<td>Periodos o bases rectificados</td>\n<td>Efecto de la corrección del historial</td>\n</tr>\n</tbody></table>\n<p>Los escenarios deben ser plausibles y estar claramente etiquetados. No elijas solo el resultado más alto ni presentes la hipótesis favorable como un ingreso asegurado. Si necesitas tomar una decisión laboral, fiscal o familiar con impacto importante, consulta la información oficial y, cuando proceda, a un profesional que pueda revisar tu expediente y circunstancias.</p>\n"
+      },
+      {
+        "id": "como-verificar-una-discrepancia-en-el-historial",
+        "title": "Cómo verificar una discrepancia en el historial",
+        "html": "<p>Si la vida laboral o las bases que muestra el servicio no coinciden con tus documentos, recopila contratos, nóminas, certificados de empresa, recibos de cotización y cualquier justificante relacionado con los periodos discutidos. Comprueba primero si el dato está desactualizado o si estás mirando una fuente distinta a la que alimenta la simulación.</p>\n<p>Usa los canales oficiales para solicitar una rectificación o información. Evita enviar documentos personales a sitios no oficiales solo para obtener una segunda estimación. Una diferencia entre una herramienta privada y el simulador oficial no demuestra por sí sola que uno de los dos esté equivocado: pueden usar entradas, supuestos, fechas de corte y modelos distintos.</p>\n<p>También puede haber periodos con reglas particulares o información pendiente de incorporar. Si el historial es complejo —por ejemplo, varios regímenes, periodos fuera de España o situaciones protegidas—, consulta cómo se computan en tu caso antes de sacar conclusiones de una cifra simplificada. Conserva la respuesta y la fecha de consulta para poder actualizarla después.</p>\n"
+      },
+      {
+        "id": "de-importe-bruto-a-planificacion-mensual",
+        "title": "De importe bruto a planificación mensual",
+        "html": "<p>La cuantía estimada puede no ser lo mismo que el dinero neto que recibirías. El tratamiento fiscal, las retenciones, las pagas y otros ingresos dependen de la situación personal y de las normas aplicables. No restes una retención genérica para convertir automáticamente una estimación bruta en importe disponible.</p>\n<p>Para construir un presupuesto de jubilación, enumera los gastos que prevés, otros ingresos y ahorros accesibles, además de la pensión estimada. Considera que algunos gastos pueden bajar y otros subir, y que los precios cambian. Una cifra mensual aislada no describe todas las necesidades de ingresos ni el coste de vida futuro.</p>\n<p>Si haces proyecciones a muchos años, indica cuándo se calcularon y qué importes están expresados en euros actuales o futuros. No confundas un importe nominal futuro con su poder adquisitivo presente. Una estimación de pensión no es una rentabilidad de inversión ni debe interpretarse como una promesa de que conservará el mismo valor real.</p>\n"
+      },
+      {
+        "id": "lista-de-comprobacion-antes-de-dar-por-buena-una-cifra",
+        "title": "Lista de comprobación antes de dar por buena una cifra",
+        "html": "<ul>\n<li><strong>Historial:</strong> comprueba periodos cotizados y bases en los registros oficiales.</li>\n<li><strong>Fecha:</strong> identifica el año y la modalidad de jubilación que estás simulando.</li>\n<li><strong>Supuestos futuros:</strong> separa lo ya registrado de lo que estás proyectando.</li>\n<li><strong>Unidad:</strong> confirma si el importe es mensual o anual, bruto o neto, y la fecha a la que se refiere.</li>\n<li><strong>Escenarios:</strong> cambia una entrada cada vez y anota los resultados con su fecha.</li>\n<li><strong>Fuente:</strong> contrasta la estimación con el simulador y la información oficial de la Seguridad Social.</li>\n</ul>\n<p>La pensión que finalmente se reconozca dependerá de los datos acreditados, las reglas vigentes y la resolución correspondiente. Vuelve a simular cuando haya cambios en tu carrera de cotización, cuando corrijas información o cuando se actualice la normativa. Para una previsión individual, la herramienta oficial y el expediente personal son referencias más adecuadas que una fórmula general.</p>\n<h3>Sobre el autor</h3>\n<blockquote>\n<p><strong>Sobre el autor:</strong> CuentaClara es un proyecto de Mario Galindo, que vive en Murcia, España. Para contactar, proponer una corrección o enviar una sugerencia, escribe a <a href=\"mailto:cuentaclaracalc@gmail.com\">cuentaclaracalc@gmail.com</a>.</p>\n</blockquote>\n<p><strong>Datos revisados: 30 de noviembre de 2026.</strong></p>\n"
+      }
+    ],
+    "headings": [
+      {
+        "id": "los-datos-principales-que-conviene-reunir",
+        "title": "Los datos principales que conviene reunir"
+      },
+      {
+        "id": "por-que-importan-tanto-el-historial-como-la-fecha",
+        "title": "Por qué importan tanto el historial como la fecha"
+      },
+      {
+        "id": "como-usar-una-estimacion-sin-sobreinterpretarla",
+        "title": "Cómo usar una estimación sin sobreinterpretarla"
+      },
+      {
+        "id": "una-forma-ordenada-de-comparar-escenarios",
+        "title": "Una forma ordenada de comparar escenarios"
+      },
+      {
+        "id": "como-verificar-una-discrepancia-en-el-historial",
+        "title": "Cómo verificar una discrepancia en el historial"
+      },
+      {
+        "id": "de-importe-bruto-a-planificacion-mensual",
+        "title": "De importe bruto a planificación mensual"
+      },
+      {
+        "id": "lista-de-comprobacion-antes-de-dar-por-buena-una-cifra",
+        "title": "Lista de comprobación antes de dar por buena una cifra"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "¿La pensión depende solo de los años cotizados?",
+        "answer": "No. También pueden influir las bases de cotización, la edad de jubilación, el régimen aplicable y las reglas vigentes. La situación personal puede introducir otros factores."
+      },
+      {
+        "question": "¿La calculadora de CuentaClara ofrece una cuantía oficial?",
+        "answer": "No. Es una proyección orientativa basada en los datos introducidos. La resolución corresponde a la Seguridad Social después de comprobar el historial y aplicar la normativa vigente."
+      },
+      {
+        "question": "¿Dónde puedo consultar mi historial y hacer una estimación oficial?",
+        "answer": "La Seguridad Social ofrece un simulador de jubilación y servicios para consultar la información disponible. Accede a los servicios oficiales y comprueba que los periodos y bases reflejan tu trayectoria."
+      },
+      {
+        "question": "¿Una estimación hecha hoy seguirá siendo válida dentro de varios años?",
+        "answer": "No necesariamente. Pueden cambiar tu carrera de cotización, la fecha de jubilación, tus bases o la legislación. Conviene actualizar la simulación cuando cambie alguno de esos datos."
+      }
+    ],
+    "relatedCalculators": [
+      {
+        "label": "Calculadora de pensión",
+        "url": "/calculadora-pension/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Seguridad Social: simulador de pensión de jubilación",
+        "url": "https://prestaciones.seg-social.es/simulador-servicio/simulador-pension-jubilacion.html"
+      },
+      {
+        "label": "BOE: texto refundido de la Ley General de la Seguridad Social",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724"
+      },
+      {
+        "label": "Seguridad Social: pensiones y prestaciones",
+        "url": "https://www.seg-social.es/wps/portal/wss/internet/Trabajadores/PrestacionesPensionesTrabajadores"
+      }
+    ]
+  },
+  {
+    "slug": "gastos-comprar-vivienda-ahorro-inicial",
+    "title": "Cuánto dinero necesitas para comprar una vivienda: entrada y gastos",
+    "summary": "Separa la parte no financiada del precio, los impuestos y los gastos de compra para calcular cuánto ahorro inicial necesitarías.",
+    "author": "Mario Galindo",
+    "publishedAt": "30 de noviembre de 2026",
+    "updatedAt": "30 de noviembre de 2026",
+    "publishedAtIso": "2026-11-30",
+    "updatedAtIso": "2026-11-30",
+    "leadHtml": "<p>El ahorro inicial para comprar una vivienda no es solo la diferencia entre el precio y la hipoteca. También hay que reservar dinero para los impuestos y gastos propios de la compraventa, además de conservar un margen para los primeros gastos de la vivienda. El total cambia según el inmueble, la comunidad autónoma, las condiciones del préstamo y la situación de cada comprador; por eso conviene hacer una lista por conceptos, en vez de aplicar un porcentaje universal.</p>\n<blockquote>\n<p><strong>Orientación general:</strong> los importes y requisitos deben comprobarse para la vivienda y la operación concretas. Esta guía no es una oferta hipotecaria ni asesoramiento financiero o fiscal.</p>\n</blockquote>\n",
+    "sections": [
+      {
+        "id": "cuatro-partidas-para-calcular-el-ahorro-inicial",
+        "title": "Cuatro partidas para calcular el ahorro inicial",
+        "html": "<p>Empieza por anotar el precio acordado y el dinero que podrías destinar a la compra. Después, separa cuatro partidas: la parte del precio que no cubriría la financiación, los impuestos de la compraventa, los gastos asociados a esa compraventa y los costes de preparación y mudanza. No todas se pagan el mismo día ni a la misma persona, pero todas pueden afectar al dinero que necesitas tener disponible.</p>\n<p>La <strong>parte no financiada</strong> es la diferencia entre el precio y el importe del préstamo que realmente te conceda el banco. No des por hecho que la entidad financiará un porcentaje concreto: su oferta puede depender de la tasación, tus ingresos, otras deudas, la estabilidad de tus ingresos y sus propios criterios. Una simulación con el 80 % puede servir para empezar, pero no sustituye una oferta ni una evaluación de solvencia.</p>\n<p>Los <strong>impuestos de compraventa</strong> dependen, entre otros factores, de si compras una vivienda nueva o usada y de la comunidad autónoma. En términos generales, la entrega de vivienda nueva puede estar sujeta a IVA y a otros tributos aplicables; la transmisión de vivienda usada suele tributar por ITP. Hay tipos, reducciones y bonificaciones que pueden variar, y su aplicación puede depender de condiciones personales o del inmueble.</p>\n<p>Los <strong>gastos de compraventa</strong> pueden incluir actuaciones notariales, registrales o de gestoría relacionadas con la escritura de compraventa. La asignación de algunos costes puede depender de la ley, del contrato y de los servicios que se soliciten. No los confundas con los gastos de formalización del préstamo hipotecario, que tienen un reparto regulado específico.</p>\n<p>Por último, reserva una partida de <strong>puesta en marcha</strong>: mudanza, suministros, posibles reparaciones, mobiliario imprescindible y cuotas o pagos iniciales asociados a la vivienda. No siempre son gastos de escritura, pero pueden llegar justo después de la compra. Si agotas todos tus ahorros en la firma, una avería o un gasto imprevisto podría tensionar el presupuesto.</p>\n"
+      },
+      {
+        "id": "vivienda-nueva-y-vivienda-usada-no-mezcles-sus-impuestos",
+        "title": "Vivienda nueva y vivienda usada: no mezcles sus impuestos",
+        "html": "<p>En una vivienda nueva adquirida directamente al promotor, la operación puede estar sujeta al IVA correspondiente y a otros impuestos relacionados con la escritura. La factura y la documentación de la operación deben dejar claro qué conceptos se aplican. Para el tipo vigente, las posibles particularidades y el tratamiento de la operación, consulta la información oficial y pide a la parte vendedora el desglose por escrito.</p>\n<p>En una vivienda usada, normalmente se analiza el ITP, cuya regulación y tipos dependen de la comunidad autónoma competente. No basta con copiar el porcentaje de otra región o de una compra anterior. Algunas comunidades establecen tipos reducidos o bonificaciones con requisitos; por ejemplo, pueden depender de edad, discapacidad, familia, valor del inmueble o destino como vivienda habitual. No presupongas que una ventaja se aplica automáticamente: revisa sus condiciones y plazos.</p>\n<p>La clasificación de la vivienda como nueva o usada y quién transmite el inmueble puede cambiar el tratamiento fiscal. También puede haber excepciones o situaciones particulares. Si hay dudas, pide la documentación de la operación y contrasta el caso con la administración tributaria competente o un profesional cualificado antes de firmar o presentar una autoliquidación.</p>\n<p>Un error de presupuesto frecuente es incluir en una sola cifra “los impuestos” sin anotar cuál se aplica, sobre qué base se calcula ni qué fuente confirma el tipo. Para evitarlo, crea una fila por impuesto, registra el porcentaje o importe que has verificado, indica la fecha de consulta y guarda el enlace oficial. Si todavía no sabes el dato, déjalo como pendiente y trabaja con varios escenarios provisionales claramente identificados.</p>\n"
+      },
+      {
+        "id": "compraventa-e-hipoteca-son-operaciones-distintas",
+        "title": "Compraventa e hipoteca son operaciones distintas",
+        "html": "<p>La compraventa documenta la transmisión de la vivienda. La hipoteca formaliza el préstamo y la garantía que se constituye sobre el inmueble. Aunque se firmen en fechas cercanas y ante notario, sus costes no deben mezclarse en una única categoría: el reparto legal de los gastos de constituir un préstamo hipotecario no asigna automáticamente todos los gastos de compraventa a una misma parte.</p>\n<p>Para préstamos sujetos a la Ley 5/2019, el Banco de España explica que la entidad asume los gastos de gestoría, registro, impuestos y notaría de la escritura del préstamo hipotecario. La persona prestataria paga la tasación y las copias de la escritura que solicite. La comisión de apertura, si existe, debe revisarse en las condiciones de la oferta; no es un gasto de compraventa ni se debe contar dos veces si ya aparece incluida en otro cálculo.</p>\n<p>La tasación también es distinta de una valoración informal o de un precio anunciado. La entidad puede usarla para evaluar el riesgo y las condiciones de financiación. Si el préstamo solicitado es inferior al precio de compra, necesitarás cubrir esa diferencia además de los impuestos y gastos. Si la tasación es inferior a lo esperado, no des por supuesto que el banco prestará la cantidad que imaginabas.</p>\n<p>Antes de aceptar una oferta, lee la información precontractual, identifica qué servicios son obligatorios y cuáles son opcionales, y solicita el desglose de cada importe. Pregunta también si hay costes por productos vinculados o bonificaciones, cómo podrían cambiar las condiciones y qué pagos se devuelven si la operación no llega a formalizarse.</p>\n"
+      },
+      {
+        "id": "ejemplo-de-presupuesto-sin-dar-por-hecho-un-porcentaje",
+        "title": "Ejemplo de presupuesto sin dar por hecho un porcentaje",
+        "html": "<p>Supongamos una vivienda con precio de <strong>200.000 €</strong> y una simulación inicial en la que el préstamo hipotético fuera de <strong>160.000 €</strong>. La diferencia de <strong>40.000 €</strong> representa la parte del precio que no cubriría ese préstamo. No significa que una entidad vaya a conceder exactamente 160.000 € ni que ese importe sea suficiente para cerrar la compra.</p>\n<p>A esa diferencia habría que añadir los impuestos y gastos de la compraventa que correspondan a la operación real. No se asigna aquí un porcentaje fijo porque el tributo, el tipo, la base aplicable y las circunstancias pueden variar. Después se añadirían los costes de formalización de la hipoteca que legalmente correspondan a la persona compradora, si los hubiera, y los gastos de mudanza o acondicionamiento que se quieran presupuestar.</p>\n<p>Una hoja de cálculo sencilla puede representarlo así:</p>\n<table>\n<thead>\n<tr>\n<th>Partida</th>\n<th>Cómo estimarla</th>\n<th>Estado</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Parte del precio no financiada</td>\n<td>Precio de compra menos préstamo concedido</td>\n<td>Confirmar con oferta</td>\n</tr>\n<tr>\n<td>Impuesto de compraventa</td>\n<td>Según tipo de vivienda, base y normativa autonómica aplicable</td>\n<td>Verificar</td>\n</tr>\n<tr>\n<td>Notaría, registro y gestoría de compraventa</td>\n<td>Según operación, documentación y servicios solicitados</td>\n<td>Pedir desglose</td>\n</tr>\n<tr>\n<td>Tasación y costes del préstamo a cargo del cliente</td>\n<td>Según ley aplicable y oferta</td>\n<td>Confirmar</td>\n</tr>\n<tr>\n<td>Mudanza, suministros y primeros arreglos</td>\n<td>Presupuesto personal</td>\n<td>Estimar</td>\n</tr>\n<tr>\n<td>Reserva después de la compra</td>\n<td>Ahorro que no se destina a la firma</td>\n<td>Decidir</td>\n</tr>\n</tbody></table>\n<p>El total se obtiene sumando las partidas verificadas, no multiplicando el precio por una regla genérica. Si no tienes todavía una oferta hipotecaria o una liquidación fiscal estimada, utiliza intervalos y actualízalos cuando recibas cifras confirmadas. Así evitas presentar una simulación preliminar como si fuera el dinero definitivo necesario.</p>\n"
+      },
+      {
+        "id": "como-hacer-un-presupuesto-util-antes-de-visitar-viviendas",
+        "title": "Cómo hacer un presupuesto útil antes de visitar viviendas",
+        "html": "<p>Primero, decide qué cantidad de ahorro no quieres comprometer. No se trata únicamente de demostrar que puedes llegar a la firma; también conviene considerar los gastos mensuales, otras deudas y un margen para imprevistos. La cifra disponible para la compra no tiene por qué coincidir con todos tus ahorros.</p>\n<p>Después, fija un precio máximo de búsqueda a partir de escenarios de financiación. Prueba más de un importe de préstamo y de cuota: la tasa de interés, el plazo y la parte financiada afectan al pago mensual y al coste total. La <a href=\"/calculadora-hipoteca/\">calculadora de hipoteca</a> permite explorar cuotas hipotéticas, pero no determina la concesión del préstamo, la TAE de una oferta ni los gastos de compra.</p>\n<p>Pide a la entidad una oferta completa y compara el coste total y sus condiciones, no solo el tipo de interés o la primera cuota. Comprueba si es fijo o variable, qué gastos y comisiones contempla, qué bonificaciones exige y qué ocurre si cambian tus circunstancias. Si se trata de un tipo variable, explora escenarios de subida para entender qué efecto tendría sobre tu presupuesto.</p>\n<p>Cuando conozcas el inmueble concreto, solicita los documentos relevantes y averigua qué obligaciones o cargas pueden afectarlo. Confirma la comunidad autónoma, la naturaleza nueva o usada de la vivienda y el impuesto que corresponde. Si dependes de una bonificación, verifica por escrito los requisitos, cómo se acredita y cuándo se aplica.</p>\n"
+      },
+      {
+        "id": "lista-de-comprobacion-antes-de-cerrar-las-cuentas",
+        "title": "Lista de comprobación antes de cerrar las cuentas",
+        "html": "<ul>\n<li><strong>Precio y financiación:</strong> separa el precio acordado, la cantidad de préstamo realmente aprobada y el dinero que aportarías. No conviertas una hipótesis de porcentaje en una promesa de financiación.</li>\n<li><strong>Impuestos:</strong> identifica el tributo aplicable a la transmisión y consulta el tipo oficial de la comunidad autónoma. Guarda la fecha de consulta y comprueba los requisitos de cualquier reducción.</li>\n<li><strong>Escrituras:</strong> separa los gastos de compraventa de los de formalización hipotecaria. Pide presupuestos y pregunta quién presta cada servicio.</li>\n<li><strong>Oferta del préstamo:</strong> revisa la información precontractual, la comisión de apertura si existe, la tasación y cualquier condición o producto asociado.</li>\n<li><strong>Dinero posterior a la firma:</strong> calcula mudanza, suministros, reparaciones y una reserva. No uses automáticamente todos los ahorros como entrada.</li>\n</ul>\n<p>Las fuentes oficiales enlazadas al final sirven para comprobar conceptos generales; no sustituyen la revisión de la documentación de la compra concreta. Actualiza el presupuesto cuando cambien el precio, la oferta de financiación, el tipo impositivo o las condiciones de elegibilidad. Un presupuesto transparente deja visibles sus hipótesis y permite saber qué cifra está confirmada y cuál sigue siendo provisional.</p>\n<h3>Sobre el autor</h3>\n<blockquote>\n<p><strong>Sobre el autor:</strong> CuentaClara es un proyecto de Mario Galindo, que vive en Murcia, España. Para contactar, proponer una corrección o enviar una sugerencia, escribe a <a href=\"mailto:cuentaclaracalc@gmail.com\">cuentaclaracalc@gmail.com</a>.</p>\n</blockquote>\n<p><strong>Datos revisados: 30 de noviembre de 2026.</strong></p>\n"
+      }
+    ],
+    "headings": [
+      {
+        "id": "cuatro-partidas-para-calcular-el-ahorro-inicial",
+        "title": "Cuatro partidas para calcular el ahorro inicial"
+      },
+      {
+        "id": "vivienda-nueva-y-vivienda-usada-no-mezcles-sus-impuestos",
+        "title": "Vivienda nueva y vivienda usada: no mezcles sus impuestos"
+      },
+      {
+        "id": "compraventa-e-hipoteca-son-operaciones-distintas",
+        "title": "Compraventa e hipoteca son operaciones distintas"
+      },
+      {
+        "id": "ejemplo-de-presupuesto-sin-dar-por-hecho-un-porcentaje",
+        "title": "Ejemplo de presupuesto sin dar por hecho un porcentaje"
+      },
+      {
+        "id": "como-hacer-un-presupuesto-util-antes-de-visitar-viviendas",
+        "title": "Cómo hacer un presupuesto útil antes de visitar viviendas"
+      },
+      {
+        "id": "lista-de-comprobacion-antes-de-cerrar-las-cuentas",
+        "title": "Lista de comprobación antes de cerrar las cuentas"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "¿El banco siempre financia el 80 % del precio de compra?",
+        "answer": "No. El porcentaje depende de la entidad, de la operación, de la tasación y de la solvencia de quien solicita la hipoteca. El 80 % es solo una hipótesis habitual para hacer una primera simulación, no una oferta ni un derecho."
+      },
+      {
+        "question": "¿El ITP es igual en toda España?",
+        "answer": "No. En las viviendas usadas, el tipo y las posibles bonificaciones dependen de la comunidad autónoma y de las circunstancias de la persona compradora. Comprueba la normativa y los requisitos oficiales aplicables a tu caso."
+      },
+      {
+        "question": "¿Quién paga los gastos de formalizar la hipoteca?",
+        "answer": "Para los préstamos sujetos a la Ley 5/2019, el banco asume notaría de la escritura del préstamo, registro, gestoría e impuestos de formalización; la persona prestataria paga la tasación y las copias que solicite. Esto no determina quién paga los gastos de la compraventa."
+      },
+      {
+        "question": "¿La calculadora de hipoteca estima el ahorro inicial completo?",
+        "answer": "No. Sirve para explorar la cuota de un préstamo hipotético. No calcula impuestos de compraventa, notaría, registro, mudanza, reformas ni otros gastos iniciales."
+      }
+    ],
+    "relatedCalculators": [
+      {
+        "label": "Calculadora de hipoteca",
+        "url": "/calculadora-hipoteca/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Banco de España: gastos asociados a la hipoteca",
+        "url": "https://clientebancario.bde.es/pcb/es/menu-horizontal/productosservici/financiacion/hipotecas/guia-textual/primerospasoscon/Gastos_asociados_a_la_hipoteca.html"
+      },
+      {
+        "label": "Finanzas para Todos: Mi vivienda",
+        "url": "https://www.finanzasparatodos.es/herramientas/mi-vivienda"
+      },
+      {
+        "label": "Agencia Tributaria: IVA en la compra de vivienda nueva",
+        "url": "https://sede.agenciatributaria.gob.es/Sede/iva/iva-operaciones-inmobiliarias/entrega-viviendas.html"
+      }
+    ]
+  },
+  {
+    "slug": "rentabilidad-real-ahorro-inflacion-costes",
+    "title": "Rentabilidad real del ahorro: inflación, impuestos y comisiones",
+    "summary": "Aprende a distinguir el crecimiento nominal del poder adquisitivo y a comparar escenarios después de inflación y costes.",
+    "author": "Mario Galindo",
+    "publishedAt": "30 de noviembre de 2026",
+    "updatedAt": "30 de noviembre de 2026",
+    "publishedAtIso": "2026-11-30",
+    "updatedAtIso": "2026-11-30",
+    "leadHtml": "<p>Una cuenta puede mostrar más euros al final de un periodo y, aun así, esos euros comprar menos que al principio. Para comparar el crecimiento del ahorro con el cambio de los precios, conviene distinguir entre <strong>rentabilidad nominal</strong> y <strong>rentabilidad real</strong>. La primera mide la variación del saldo en dinero; la segunda estima cómo cambia su poder adquisitivo. Los impuestos y las comisiones también pueden reducir el resultado que finalmente queda disponible.</p>\n<blockquote>\n<p><strong>Orientación:</strong> los ejemplos de esta guía son matemáticos, no previsiones de rentabilidad ni recomendaciones de productos.</p>\n</blockquote>\n",
+    "sections": [
+      {
+        "id": "que-mide-cada-tipo-de-rentabilidad",
+        "title": "Qué mide cada tipo de rentabilidad",
+        "html": "<p>La rentabilidad <strong>nominal</strong> expresa el cambio del dinero sin ajustar por la inflación. Si un saldo pasa de 1.000 € a 1.030 € en un año, su crecimiento nominal es del 3 %, antes de considerar costes e impuestos. Este porcentaje describe euros, no necesariamente cuántos bienes y servicios puedes comprar con ellos.</p>\n<p>La inflación representa el aumento general de precios durante un periodo. Cuando los precios suben, una misma cantidad de dinero puede comprar menos. Si la rentabilidad de un ahorro queda por debajo de la inflación del periodo, su poder adquisitivo puede disminuir aunque el saldo nominal haya aumentado.</p>\n<p>La rentabilidad <strong>real</strong> compara el cambio del saldo con el cambio de precios. Si se usan tasas anuales para el mismo periodo y no se consideran impuestos ni costes, la relación exacta es:</p>\n<p><strong>Rentabilidad real = (1 + rentabilidad nominal) / (1 + inflación) - 1</strong></p>\n<p>Restar inflación a la rentabilidad nominal puede servir como aproximación cuando las tasas son pequeñas, pero no es la relación exacta. Además, el resultado real después de impuestos y comisiones requiere introducir esos elementos por separado y conocer cómo se aplican en el producto concreto.</p>\n"
+      },
+      {
+        "id": "ejemplo-con-una-hipotesis-sencilla",
+        "title": "Ejemplo con una hipótesis sencilla",
+        "html": "<p>Supongamos que un ahorro obtiene un 3 % nominal durante un año y que la inflación del mismo periodo es del 2 %. La relación anterior da: <strong>1,03 / 1,02 - 1</strong>, aproximadamente un <strong>0,98 % real</strong> antes de impuestos y costes. El saldo ha aumentado un 3 % en euros, pero el poder de compra estimado habría aumentado menos.</p>\n<p>Si la inflación fuera superior al rendimiento nominal, la rentabilidad real sería negativa antes de impuestos y costes. Eso no significa que el saldo haya bajado en euros: significa que el aumento de precios habría superado el crecimiento del saldo. Las dos afirmaciones pueden ser ciertas al mismo tiempo, porque describen medidas distintas.</p>\n<p>El ejemplo no predice ningún rendimiento ni inflación futura. Para un periodo de varios años, no se puede calcular el resultado real multiplicando una única tasa anual por el número de años si las tasas cambian. En un modelo de tasas constantes, la relación acumulada puede expresarse como el cociente entre el factor de crecimiento del saldo y el factor de aumento de precios; en la vida real ambos pueden variar cada año.</p>\n"
+      },
+      {
+        "id": "inflacion-acumulada-y-poder-adquisitivo-futuro",
+        "title": "Inflación acumulada y poder adquisitivo futuro",
+        "html": "<p>Para imaginar qué poder de compra tendría una cantidad futura, se puede traducirla a euros de hoy usando una hipótesis explícita de inflación. Por ejemplo, <strong>1.000 € dentro de diez años</strong>, con una inflación hipotética constante del 2 % anual, equivaldrían a aproximadamente <strong>820 € de poder adquisitivo actual</strong>: 1.000 / (1,02 elevado a 10). El cálculo ilustra el efecto acumulado, no pronostica la inflación real ni el precio de una cesta concreta.</p>\n<p>El resultado depende mucho del periodo y de la tasa que se suponga. Una pequeña diferencia anual puede acumularse con el tiempo, por lo que conviene mostrar el supuesto junto al importe final. No presentes una conversión a euros de hoy como una cifra oficial o garantizada: es una comparación basada en una hipótesis.</p>\n<p>El IPC del INE permite consultar variaciones de precios para periodos pasados y actualizar importes con el índice. Eso puede ayudar a revisar cómo cambió un valor histórico en el periodo elegido. No convierte el IPC pasado en una predicción futura. Para periodos incompletos, categorías particulares o necesidades específicas, revisa la metodología y el alcance del indicador.</p>\n"
+      },
+      {
+        "id": "por-que-tu-inflacion-personal-puede-ser-diferente",
+        "title": "Por qué tu inflación personal puede ser diferente",
+        "html": "<p>El IPC resume la variación de precios de una cesta representativa de consumo. Cada hogar gasta de manera distinta: vivienda, transporte, alimentación, energía, salud y otros conceptos pueden tener pesos distintos en el presupuesto. Por eso, el impacto que siente una persona puede separarse de la cifra general, especialmente si una partida importante de su gasto cambia de precio más deprisa o más despacio.</p>\n<p>No es correcto tomar el cambio de precio de un solo producto y llamarlo inflación general. Tampoco es preciso usar una tasa nacional como descripción exacta de cada presupuesto. Para una planificación personal, puedes revisar tus propios gastos por categorías y comparar su evolución, dejando claro que es un cálculo doméstico y no el IPC oficial.</p>\n<p>El plazo importa: comparar una rentabilidad de un año con inflación de un periodo distinto puede dar un resultado engañoso. Alinea fechas y periodicidad. Si una tasa es efectiva anual y otra corresponde a un periodo mensual o a un índice acumulado de varios años, conviértelas a periodos comparables antes de aplicar una fórmula.</p>\n"
+      },
+      {
+        "id": "impuestos-comisiones-y-condiciones-del-producto",
+        "title": "Impuestos, comisiones y condiciones del producto",
+        "html": "<p>La rentabilidad real anterior todavía no representa necesariamente el resultado neto que recibirías. Un producto puede incluir comisión de mantenimiento, gestión, entrada, salida, custodia, transacción u otros gastos. Comprueba cuáles se cobran, cuándo y sobre qué importe. Una comisión fija afecta de forma distinta a un saldo pequeño y a uno grande, mientras que un porcentaje puede acumularse de otra manera.</p>\n<p>Los impuestos también dependen del tipo de producto, de los rendimientos obtenidos y de la situación fiscal. No restes un tipo impositivo general a la rentabilidad sin comprobar la base, el momento de tributación y las reglas aplicables. Para estimar el dinero disponible, utiliza la documentación del producto y la información oficial fiscal vigente, o consulta a un profesional si tu situación lo requiere.</p>\n<p>Al comparar cuentas o depósitos, revisa la TAE y las condiciones de remuneración. El Banco de España explica que la TAE permite considerar determinados gastos y comisiones asociados bajo supuestos definidos, pero no sustituye la lectura completa de las condiciones ni incluye automáticamente la inflación o el efecto fiscal personal. Una TAE de un producto bancario tampoco debe compararse sin más con una rentabilidad hipotética de inversión que tenga riesgo distinto.</p>\n<p>Comprueba también la disponibilidad del dinero, la duración de la oferta, los límites de saldo remunerado y las consecuencias de cancelar o retirar antes de tiempo. Un tipo promocional puede aplicarse solo durante un periodo o hasta cierto importe. La rentabilidad anunciada no cuenta toda la historia si las condiciones cambian o el dinero no está disponible cuando lo necesitas.</p>\n"
+      },
+      {
+        "id": "como-usar-una-simulacion-de-interes-compuesto",
+        "title": "Cómo usar una simulación de interés compuesto",
+        "html": "<p>La <a href=\"/calculadora-interes-compuesto/\">calculadora de interés compuesto</a> proyecta el saldo con una tasa nominal anual introducida por el usuario, que el modelo distribuye en periodos mensuales, y puede añadir aportaciones periódicas. No reduce el resultado por inflación, impuestos ni comisiones. El saldo que muestra es nominal bajo una hipótesis constante; no es una promesa de crecimiento ni una estimación del poder adquisitivo futuro.</p>\n<p>Para explorar cómo influye la inflación, guarda el resultado nominal y conviértelo por separado con uno o varios escenarios hipotéticos. Mantén claro si los rendimientos y la inflación se expresan ambos como tasas nominales anuales y si cubren el mismo periodo. No introduzcas una inflación como si fuera una comisión dentro de la calculadora cuando la herramienta no la modela.</p>\n<p>Prueba al menos tres escenarios: uno sin crecimiento nominal, otro moderado y otro más alto, identificándolos como supuestos. Añade después costes e impuestos solo si puedes estimar su tratamiento de forma coherente. No es necesario asumir que una tasa se repetirá cada año; la realidad puede variar, y algunos productos pueden tener pérdidas o condiciones diferentes.</p>\n<table>\n<thead>\n<tr>\n<th>Pregunta</th>\n<th>Dato que revisar</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>¿Cuánto aumenta el saldo en euros?</td>\n<td>Rentabilidad nominal para el mismo periodo</td>\n</tr>\n<tr>\n<td>¿Qué poder de compra tendría?</td>\n<td>Inflación observada o hipótesis comparable</td>\n</tr>\n<tr>\n<td>¿Qué queda después de costes?</td>\n<td>Comisiones y gastos aplicables</td>\n</tr>\n<tr>\n<td>¿Qué quedaría disponible tras impuestos?</td>\n<td>Tratamiento fiscal del producto y de la situación</td>\n</tr>\n<tr>\n<td>¿Puedo acceder al dinero?</td>\n<td>Plazos, penalizaciones y condiciones de retirada</td>\n</tr>\n</tbody></table>\n<p>Esta separación evita llamar “ganancia real” a una cifra que solo refleja crecimiento nominal. También permite detectar cuándo una oferta muestra una tasa bruta, cuándo se presenta una tasa neta y qué conceptos todavía faltan por descontar.</p>\n"
+      },
+      {
+        "id": "una-comparacion-prudente-entre-productos",
+        "title": "Una comparación prudente entre productos",
+        "html": "<p>Compara productos con el mismo horizonte, importe inicial y frecuencia de aportaciones. Revisa el riesgo, la liquidez, las garantías, los costes y qué ocurre al cancelar o retirar. Una rentabilidad más alta no implica automáticamente que el producto sea más adecuado; puede incorporar riesgos y restricciones que la cifra no muestra.</p>\n<p>No compares directamente el resultado de una inversión hipotética con el tipo de una cuenta garantizada sin explicar las diferencias. Los rendimientos variables pueden subir o bajar y el capital puede estar expuesto a pérdidas. Comprueba qué protección se aplica y a qué producto, sin asumir que cualquier saldo o inversión tiene la misma cobertura.</p>\n<p>Guarda una captura o copia de la información contractual y registra la fecha en que consultaste cada dato. Si la remuneración cambia, actualiza el escenario. El propósito de la comparación es entender qué supuestos conducen a cada resultado, no identificar un producto ganador solo por una cifra.</p>\n"
+      },
+      {
+        "id": "lista-de-comprobacion",
+        "title": "Lista de comprobación",
+        "html": "<ul>\n<li><strong>Mismo periodo:</strong> alinea la rentabilidad y la inflación en fechas y periodicidad.</li>\n<li><strong>Tasa comparable:</strong> distingue tipo nominal, efectivo y TAE; lee qué costes incluye cada medida.</li>\n<li><strong>Poder adquisitivo:</strong> calcula el efecto de la inflación como una hipótesis, no como una predicción.</li>\n<li><strong>Costes e impuestos:</strong> revisa el tratamiento real del producto antes de llamar “neto” al resultado.</li>\n<li><strong>Riesgo y acceso:</strong> comprueba posibles pérdidas, límites, vencimientos y costes de retirada.</li>\n<li><strong>Actualización:</strong> anota cuándo consultaste las condiciones y vuelve a revisarlas si cambian.</li>\n</ul>\n<p>La rentabilidad nominal informa sobre euros; la real ayuda a pensar en capacidad de compra; el resultado neto depende además de costes e impuestos. Mantener estas medidas separadas hace que las proyecciones sean más transparentes y evita interpretar una simulación como garantía de ahorro futuro.</p>\n<h3>Sobre el autor</h3>\n<blockquote>\n<p><strong>Sobre el autor:</strong> CuentaClara es un proyecto de Mario Galindo, que vive en Murcia, España. Para contactar, proponer una corrección o enviar una sugerencia, escribe a <a href=\"mailto:cuentaclaracalc@gmail.com\">cuentaclaracalc@gmail.com</a>.</p>\n</blockquote>\n<p><strong>Datos revisados: 30 de noviembre de 2026.</strong></p>\n"
+      }
+    ],
+    "headings": [
+      {
+        "id": "que-mide-cada-tipo-de-rentabilidad",
+        "title": "Qué mide cada tipo de rentabilidad"
+      },
+      {
+        "id": "ejemplo-con-una-hipotesis-sencilla",
+        "title": "Ejemplo con una hipótesis sencilla"
+      },
+      {
+        "id": "inflacion-acumulada-y-poder-adquisitivo-futuro",
+        "title": "Inflación acumulada y poder adquisitivo futuro"
+      },
+      {
+        "id": "por-que-tu-inflacion-personal-puede-ser-diferente",
+        "title": "Por qué tu inflación personal puede ser diferente"
+      },
+      {
+        "id": "impuestos-comisiones-y-condiciones-del-producto",
+        "title": "Impuestos, comisiones y condiciones del producto"
+      },
+      {
+        "id": "como-usar-una-simulacion-de-interes-compuesto",
+        "title": "Cómo usar una simulación de interés compuesto"
+      },
+      {
+        "id": "una-comparacion-prudente-entre-productos",
+        "title": "Una comparación prudente entre productos"
+      },
+      {
+        "id": "lista-de-comprobacion",
+        "title": "Lista de comprobación"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "¿Rentabilidad nominal y rentabilidad real son lo mismo?",
+        "answer": "No. La rentabilidad nominal mide el cambio en euros; la real descuenta el efecto de la inflación sobre el poder adquisitivo. También habría que considerar impuestos y costes para aproximar el resultado neto."
+      },
+      {
+        "question": "¿Basta con restar la inflación a la rentabilidad?",
+        "answer": "Es una aproximación. Si se comparan tasas anuales, la relación exacta antes de impuestos y costes es (1 + rentabilidad nominal) / (1 + inflación) - 1."
+      },
+      {
+        "question": "¿La calculadora de interés compuesto de CuentaClara descuenta inflación?",
+        "answer": "No. Proyecta importes nominales con la hipótesis constante que introduzcas y no descuenta inflación, impuestos ni comisiones."
+      },
+      {
+        "question": "¿La inflación personal es igual al IPC?",
+        "answer": "No necesariamente. El IPC mide la evolución de una cesta representativa; el efecto en cada hogar depende de sus propios gastos y de cuánto cambien sus precios."
+      }
+    ],
+    "relatedCalculators": [
+      {
+        "label": "Calculadora de interés compuesto",
+        "url": "/calculadora-interes-compuesto/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "INE: cálculo de variaciones del IPC",
+        "url": "https://ine.es/varipc/index.do"
+      },
+      {
+        "label": "Banco de España: TAE de un depósito o producto de ahorro",
+        "url": "https://clientebancario.bde.es/pcb/es/menu-horizontal/podemosayudarte/tiposinteres/guia_textual/latae/tae_deposito.html"
+      },
+      {
+        "label": "Finanzas para Todos: inflación y tipos de interés",
+        "url": "https://www.finanzasparatodos.es/asi-afecta-la-subida-de-tipos-de-interes-a-nuestras-finanzas"
+      }
+    ]
+  },
+  {
     "slug": "cuanto-crece-ahorro-aportaciones-mensuales",
     "title": "Cuánto crece tu ahorro con aportaciones mensuales: tabla a 10, 20 y 30 años",
     "summary": "Compara 27 escenarios hipotéticos de ahorro mensual y descubre cómo influyen el tiempo, las aportaciones y la rentabilidad.",

@@ -211,6 +211,7 @@ describe('App', () => {
       .map(guide => `/guias/${guide.slug}/`);
     expect(guideLinks).toHaveLength(GUIDE_SEO_DATA.length);
     expect(guideLinks.map(link => link.getAttribute('href'))).toEqual(expectedGuidePaths);
+    expect(guideLinks[0].querySelector('.card-action')?.textContent?.trim()).toBe('Leer la guía');
     expect(element.querySelector('.home-guides h2')?.textContent).toBe('Guías');
     expect(element.querySelector('.home-guides-more')?.getAttribute('href')).toBe('/guias/');
     expect(element.querySelector('.home-guides-more')?.textContent).toContain('Ver todas las guías');

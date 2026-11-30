@@ -21,7 +21,7 @@ describe('GuidePages', () => {
     expect(element.querySelector('.topbar .topbar-meta')?.textContent).toContain('Calculadoras para España');
     expect(element.querySelectorAll('.topbar .topbar-nav a')).toHaveLength(7);
     expect(element.querySelector('h1')?.textContent).toContain('Guías de finanzas personales');
-    expect(element.querySelectorAll('.guide-card')).toHaveLength(7);
+    expect(element.querySelectorAll('.guide-card')).toHaveLength(12);
     expect(element.querySelector('a[href="/guias/cuanto-crece-ahorro-aportaciones-mensuales/"]')).not.toBeNull();
     expect(element.querySelector('a[href="/guias/salario-bruto-neto/"]')).not.toBeNull();
     expect(element.querySelector('a[href="/guias/retencion-irpf-nomina-renta/"]')).not.toBeNull();
@@ -29,6 +29,12 @@ describe('GuidePages', () => {
     expect(element.querySelector('a[href="/guias/12-o-14-pagas-que-cambia-en-tu-sueldo/"]')).not.toBeNull();
     expect(element.querySelector('a[href="/guias/que-incluye-un-finiquito-y-que-no/"]')).not.toBeNull();
     expect(element.querySelector('a[href="/guias/hipoteca-sistema-frances-amortizacion-constante/"]')).not.toBeNull();
+    expect(element.querySelector('a[href="/guias/gastos-comprar-vivienda-ahorro-inicial/"]')).not.toBeNull();
+    expect(element.querySelector('a[href="/guias/amortizar-hipoteca-reducir-cuota-o-plazo/"]')).not.toBeNull();
+    expect(element.querySelector('a[href="/guias/calcular-pension-jubilacion-que-datos-revisar/"]')).not.toBeNull();
+    expect(element.querySelector('a[href="/guias/rentabilidad-real-ahorro-inflacion-costes/"]')).not.toBeNull();
+    expect(element.querySelector('a[href="/guias/amortizar-anticipadamente-prestamo-personal/"]')).not.toBeNull();
+    expect(element.querySelector('.guide-card-link')?.textContent?.trim()).toBe('Leer la guía');
   });
 
   it('renders all savings scenarios with the engine results', async () => {

@@ -123,7 +123,7 @@ import { CanonicalLink } from './seo/canonical-link.directive';
                 <p class="guide-card-date">Actualizado {{ guide.updatedAt }}</p>
                 <h2><a [canonicalLink]="'/guias/' + guide.slug + '/'">{{ guide.title }}</a></h2>
                 <p>{{ guide.summary }}</p>
-                <a class="guide-card-link" [canonicalLink]="'/guias/' + guide.slug + '/'">Leer la guía <span aria-hidden="true">→</span></a>
+                <a class="guide-card-link" [canonicalLink]="'/guias/' + guide.slug + '/'">Leer la guía</a>
               </article>
             }
           </div>
