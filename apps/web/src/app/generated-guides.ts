@@ -17,6 +17,278 @@ export interface GuideArticle {
 
 export const GUIDE_ARTICLES: readonly GuideArticle[] = [
   {
+    "slug": "fondo-emergencia-como-calcularlo",
+    "title": "Fondo de emergencia: cuánto ahorrar y cómo empezar",
+    "summary": "Aprende a calcular un colchón para imprevistos, separar gastos previsibles y elegir una meta adaptada a tu presupuesto.",
+    "author": "Mario Galindo",
+    "publishedAt": "19 de diciembre de 2026",
+    "updatedAt": "19 de diciembre de 2026",
+    "publishedAtIso": "2026-12-19",
+    "updatedAtIso": "2026-12-19",
+    "leadHtml": "<p>Una avería urgente, un gasto médico no previsto o una reducción inesperada de ingresos pueden alterar el presupuesto de cualquier hogar. Un <strong>fondo de emergencia</strong> es una cantidad reservada para atender necesidades de este tipo sin depender inmediatamente de un préstamo o de una venta apresurada. Su tamaño no es universal: depende de los gastos que necesitas cubrir, de la estabilidad de tus ingresos y de otros recursos disponibles.</p>\n<blockquote>\n<p><strong>Orientación general:</strong> las cifras de esta guía son ejemplos, no objetivos obligatorios ni recomendaciones personalizadas. La disponibilidad y las condiciones del dinero importan tanto como la cantidad ahorrada.</p>\n</blockquote>\n",
+    "sections": [
+      {
+        "id": "que-es-y-para-que-sirve",
+        "title": "Qué es y para qué sirve",
+        "html": "<p>El fondo funciona como un margen de seguridad separado del dinero que necesitas para los pagos ordinarios. No evita que ocurra un imprevisto, pero puede darte tiempo para afrontar el gasto o reorganizar el presupuesto. Por ejemplo, si una reparación imprescindible no puede esperar, disponer de efectivo puede reducir la necesidad de financiarla.</p>\n<p>También puede ayudar si tus ingresos bajan temporalmente. En ese caso no se trata necesariamente de pagar una única factura, sino de cubrir durante un tiempo una parte de los gastos básicos. La cantidad que necesitarías dependerá de qué ingresos sigan entrando y de qué costes puedas reducir sin comprometer necesidades importantes.</p>\n<p>Separar el fondo de otros objetivos facilita saber para qué está disponible. Las vacaciones, un cambio de móvil previsto o una compra planificada pueden tener su propio ahorro. El dinero para una emergencia no debería contarse al mismo tiempo como disponible para esos planes y como protección frente a imprevistos.</p>\n"
+      },
+      {
+        "id": "empieza-por-los-gastos-esenciales",
+        "title": "Empieza por los gastos esenciales",
+        "html": "<p>Revisa varios meses de movimientos y anota qué pagos necesitarías mantener ante una reducción de ingresos. Es habitual incluir vivienda, alimentación básica, suministros, transporte necesario, seguros relevantes, cuotas de deuda y otros gastos indispensables para tu hogar. La lista concreta cambia según las personas a cargo, la situación de vivienda y las necesidades de cada familia.</p>\n<p>No uses automáticamente el salario bruto como coste mensual. El sueldo bruto incluye cantidades que no recibes en la cuenta y no indica cuánto necesitas gastar. Si partes de los ingresos para organizar tu presupuesto, la <a href=\"/sueldo-neto/\">calculadora de sueldo neto</a> ofrece una estimación orientativa, no una copia exacta de tu nómina.</p>\n<p>Conviene distinguir gastos fijos de gastos esenciales: una cuota puede ser fija y no indispensable, mientras que la alimentación es esencial aunque varíe cada mes. Si tienes importes anuales necesarios, como una póliza, puedes dividirlos entre doce para estimar su peso mensual y reservar dinero por separado para cuando venzan.</p>\n"
+      },
+      {
+        "id": "un-ejemplo-de-objetivo-por-meses",
+        "title": "Un ejemplo de objetivo por meses",
+        "html": "<p>Imagina un hogar que estima 1.200 € de gastos esenciales al mes. Multiplicar esa cantidad por el número de meses que quiere cubrir produce una referencia inicial:</p>\n<table>\n<thead>\n<tr>\n<th>Horizonte elegido</th>\n<th>Operación</th>\n<th align=\"right\">Objetivo aproximado</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Un mes</td>\n<td>1.200 € × 1</td>\n<td align=\"right\">1.200 €</td>\n</tr>\n<tr>\n<td>Tres meses</td>\n<td>1.200 € × 3</td>\n<td align=\"right\">3.600 €</td>\n</tr>\n<tr>\n<td>Seis meses</td>\n<td>1.200 € × 6</td>\n<td align=\"right\">7.200 €</td>\n</tr>\n</tbody></table>\n<p>El material educativo del Banco de España menciona entre tres y seis meses de gastos fijos como referencia. No es una garantía de que un imprevisto termine dentro de ese plazo ni una cantidad adecuada para todas las personas. Puedes comenzar con una meta menor y revisarla conforme conozcas mejor tu presupuesto.</p>\n<p>Si el hogar ya tiene 600 € reservados y se marca una primera meta de 1.200 €, faltan 600 €. Con aportaciones hipotéticas de 50 € al mes, sin contar intereses ni retiradas, necesitaría doce meses para alcanzarla. Si un mes no puede aportar o usa parte del dinero, el calendario cambia; la prioridad es que el plan sea viable.</p>\n"
+      },
+      {
+        "id": "como-decidir-un-margen-adecuado",
+        "title": "Cómo decidir un margen adecuado",
+        "html": "<p>Una cantidad expresada en meses sirve para ordenar la conversación, pero no sustituye el análisis de tu situación. Considera si tus ingresos son regulares o variables, si dependen de una sola fuente y cuánto tiempo podrías tardar en recuperarlos. También pueden influir las personas que dependen de esos ingresos y la facilidad para reducir gastos.</p>\n<p>Revisa qué protección o recursos tienes realmente disponibles, sin contar dos veces el mismo dinero. Una ayuda futura puede estar sujeta a requisitos y tardar en recibirse; un límite de crédito no es ahorro y usarlo puede generar intereses. Si compartes gastos, aclara qué parte corresponde a cada persona y cómo se accedería al dinero en caso de necesidad.</p>\n<p>Un fondo mayor puede dar más margen, pero dedicar todo el dinero disponible a una sola meta también implica renunciar temporalmente a otras necesidades. Si tienes deudas o pagos atrasados, anota sus condiciones y vencimientos antes de decidir cómo repartir cada aportación. Ante dificultades de pago, puede ser útil pedir información a la entidad o buscar orientación independiente.</p>\n"
+      },
+      {
+        "id": "gastos-previstos-frente-a-emergencias",
+        "title": "Gastos previstos frente a emergencias",
+        "html": "<p>Un gasto no deja de ser previsible porque ocurra una vez al año. Impuestos conocidos, revisiones periódicas, matrículas o regalos recurrentes pueden aparecer con suficiente antelación para crear una reserva específica. Dividir el importe estimado entre los meses disponibles ayuda a repartir el esfuerzo, aunque el coste final pueda cambiar.</p>\n<p>En cambio, una avería repentina o una pérdida inesperada de ingresos no tienen necesariamente una fecha conocida. Para estos casos se reserva el fondo de emergencia. La frontera no siempre es perfecta: una reparación puede ser urgente aunque supieras que el aparato era antiguo. Lo importante es decidir con criterio, no sentirse culpable por usar el dinero cuando cumple su propósito.</p>\n<p>Antes de recurrir al fondo, comprueba la urgencia, si el gasto es necesario y si existe otra reserva destinada a ese concepto. Evita financiar un gasto ordinario recurrente con el fondo todos los meses sin revisar el presupuesto: eso indicaría que los ingresos y los gastos habituales necesitan otra planificación.</p>\n"
+      },
+      {
+        "id": "donde-mantener-el-dinero",
+        "title": "Dónde mantener el dinero",
+        "html": "<p>La característica principal de un fondo de emergencia es poder disponer de él cuando haga falta. Revisa el plazo de acceso, los horarios y medios de retirada, las comisiones y cualquier penalización antes de colocar el dinero en un producto. Una rentabilidad anunciada puede ser menos útil para este objetivo si retirar el saldo exige esperar o asumir costes.</p>\n<p>El material del Banco de España sobre ahorro destaca la disponibilidad inmediata y la separación respecto a la cuenta de pagos habituales. Compara las condiciones actuales de las alternativas disponibles y confirma qué protección corresponde a cada producto y entidad. No todos los instrumentos financieros tienen la misma garantía ni el mismo riesgo de pérdida.</p>\n<p>La inflación puede reducir el poder adquisitivo del saldo con el tiempo, pero perseguir una rentabilidad incierta puede introducir riesgos incompatibles con una necesidad urgente. La guía sobre <a href=\"/guias/rentabilidad-real-ahorro-inflacion-costes/\">rentabilidad real, inflación y costes</a> explica por qué crecimiento nominal y capacidad de compra no son lo mismo.</p>\n"
+      },
+      {
+        "id": "un-plan-para-empezar-poco-a-poco",
+        "title": "Un plan para empezar poco a poco",
+        "html": "<p>Primero calcula una cantidad inicial que puedas reservar sin dejar de atender pagos esenciales. Puede ser pequeña: el objetivo es establecer una práctica sostenible y evitar que el plan dependa de un mes excepcional. Si tus ingresos cambian, puedes fijar una cantidad flexible en lugar de comprometer siempre la misma.</p>\n<p>Después elige un momento para apartar el dinero y comprueba periódicamente si realmente llega al fondo. Una transferencia programada puede facilitarlo, siempre que quede saldo suficiente para recibos y que puedas modificarla cuando cambien tus circunstancias. Si aparecen comisiones por mover el dinero, inclúyelas en la comparación.</p>\n<p>Divide la meta en etapas. Alcanzar un pequeño primer colchón, después cubrir un mes y más adelante revisar una meta de varios meses puede resultar más fácil de seguir que mirar solo la cifra final. No es necesario asumir una rentabilidad para calcular estas etapas: divide lo que falta entre la aportación prevista y entiende el resultado como un plazo aproximado.</p>\n<p>La <a href=\"/calculadora-interes-compuesto/\">calculadora de interés compuesto</a> permite explorar aportaciones mensuales bajo una tasa nominal constante, incluso usando una hipótesis de interés cero. No modela automáticamente retiradas imprevistas, impuestos, comisiones ni disponibilidad; tampoco garantiza el rendimiento que introduzcas.</p>\n"
+      },
+      {
+        "id": "cuando-utilizarlo-y-como-reponerlo",
+        "title": "Cuándo utilizarlo y cómo reponerlo",
+        "html": "<p>Usa el fondo cuando una necesidad inesperada y prioritaria lo justifique. Si la emergencia es una pérdida de ingresos, puede ser necesario retirar cantidades durante varios meses en lugar de hacer un único pago. Registra lo utilizado y ajusta el presupuesto con los datos que tengas, sin dar por supuesto cuándo terminará la situación.</p>\n<p>Después de utilizarlo, revisa cuánto queda y qué otros pagos inmediatos debes atender. Puedes definir un plan de reposición compatible con tus ingresos actuales, empezando por una cantidad modesta. No es obligatorio reconstruirlo de golpe ni recurrir a un crédito costoso solo para que la cuenta vuelva a mostrar la cifra anterior.</p>\n<p>Actualiza el objetivo cuando cambien la vivienda, los gastos esenciales, las personas a cargo o la estabilidad de los ingresos. Revisa también las condiciones del lugar donde guardas el dinero. Una cifra que era suficiente para un presupuesto anterior puede dejar de representar los mismos meses de cobertura.</p>\n"
+      },
+      {
+        "id": "lista-de-comprobacion",
+        "title": "Lista de comprobación",
+        "html": "<ul>\n<li><strong>Calcula gastos esenciales:</strong> utiliza importes reales y revisa tanto los mensuales como los periódicos.</li>\n<li><strong>Elige una primera meta:</strong> adapta el horizonte a tu situación sin tratar una referencia general como obligación.</li>\n<li><strong>Separa objetivos:</strong> reserva aparte el dinero para facturas y compras que ya puedes prever.</li>\n<li><strong>Comprueba el acceso:</strong> lee plazos, comisiones, protección aplicable y posibles penalizaciones.</li>\n<li><strong>Aporta de forma sostenible:</strong> ajusta la cantidad cuando cambien los ingresos o los pagos.</li>\n<li><strong>Revisa y repón:</strong> tras una retirada, actualiza el plan de acuerdo con tu presupuesto.</li>\n</ul>\n<h3>Sobre el autor</h3>\n<blockquote>\n<p><strong>Sobre el autor:</strong> CuentaClara es un proyecto de Mario Galindo, que vive en Murcia, España. Para contactar, proponer una corrección o enviar una sugerencia, escribe a <a href=\"mailto:cuentaclaracalc@gmail.com\">cuentaclaracalc@gmail.com</a>.</p>\n</blockquote>\n<p><strong>Datos revisados: 19 de diciembre de 2026.</strong></p>\n"
+      }
+    ],
+    "headings": [
+      {
+        "id": "que-es-y-para-que-sirve",
+        "title": "Qué es y para qué sirve"
+      },
+      {
+        "id": "empieza-por-los-gastos-esenciales",
+        "title": "Empieza por los gastos esenciales"
+      },
+      {
+        "id": "un-ejemplo-de-objetivo-por-meses",
+        "title": "Un ejemplo de objetivo por meses"
+      },
+      {
+        "id": "como-decidir-un-margen-adecuado",
+        "title": "Cómo decidir un margen adecuado"
+      },
+      {
+        "id": "gastos-previstos-frente-a-emergencias",
+        "title": "Gastos previstos frente a emergencias"
+      },
+      {
+        "id": "donde-mantener-el-dinero",
+        "title": "Dónde mantener el dinero"
+      },
+      {
+        "id": "un-plan-para-empezar-poco-a-poco",
+        "title": "Un plan para empezar poco a poco"
+      },
+      {
+        "id": "cuando-utilizarlo-y-como-reponerlo",
+        "title": "Cuándo utilizarlo y cómo reponerlo"
+      },
+      {
+        "id": "lista-de-comprobacion",
+        "title": "Lista de comprobación"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "¿Cuánto dinero debe tener un fondo de emergencia?",
+        "answer": "Una referencia habitual es cubrir entre tres y seis meses de gastos esenciales, pero no es una cifra obligatoria. Ajusta la meta a tus ingresos, compromisos y circunstancias."
+      },
+      {
+        "question": "¿El fondo se calcula con el sueldo o con los gastos?",
+        "answer": "Para estimar cuántos meses podrías cubrir, parte de los gastos esenciales mensuales. El sueldo disponible ayuda después a decidir cuánto puedes aportar."
+      },
+      {
+        "question": "¿Debo usar el fondo para una factura anual?",
+        "answer": "Si conoces la factura y puedes prever su vencimiento, puedes ahorrar para ella por separado. El fondo se reserva para necesidades imprevistas o urgentes."
+      },
+      {
+        "question": "¿La calculadora de interés compuesto garantiza la rentabilidad del fondo?",
+        "answer": "No. Proyecta un escenario nominal con una tasa constante introducida por ti; no garantiza rendimientos ni modela la disponibilidad del dinero, impuestos o comisiones."
+      }
+    ],
+    "relatedCalculators": [
+      {
+        "label": "Calculadora de sueldo neto",
+        "url": "/sueldo-neto/"
+      },
+      {
+        "label": "Calculadora de interés compuesto",
+        "url": "/calculadora-interes-compuesto/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Banco de España: gestión de las finanzas personales",
+        "url": "https://www.bde.es/f/webbe/INF/MenuHorizontal/AreasActuacion/conducta/ficheros/Sesion4Gestionfinanzaspersonales.pdf"
+      },
+      {
+        "label": "Banco de España: ahorro y objetivos",
+        "url": "https://clientebancario.bde.es/f/webcb/RCL/ActualidadEducacionFinanciera/EducacionFinanciera/QueSeHace/Actividades/02_Ahorro_y_objetivos.pdf"
+      },
+      {
+        "label": "INE: cálculo de variaciones del IPC",
+        "url": "https://ine.es/varipc/index.do"
+      }
+    ]
+  },
+  {
+    "slug": "hipoteca-fija-variable-mixta-como-comparar",
+    "title": "Hipoteca fija, variable o mixta: qué comparar antes de elegir",
+    "summary": "Conoce cómo cambia el interés en cada modalidad, qué implica una revisión y qué datos necesitas para comparar ofertas.",
+    "author": "Mario Galindo",
+    "publishedAt": "19 de diciembre de 2026",
+    "updatedAt": "19 de diciembre de 2026",
+    "publishedAtIso": "2026-12-19",
+    "updatedAtIso": "2026-12-19",
+    "leadHtml": "<p>Una hipoteca puede aplicar un interés fijo, uno variable o combinar ambos durante distintas etapas. Esta elección afecta a la forma en que puede cambiar la cuota y a la incertidumbre sobre los pagos futuros. Para comparar ofertas no basta con mirar el primer recibo: también importan el plazo, las condiciones del tipo, los gastos, los productos asociados y la capacidad del hogar para asumir cambios.</p>\n<blockquote>\n<p><strong>Información orientativa:</strong> los ejemplos de tipos son hipótesis para explicar el mecanismo, no previsiones del euríbor ni recomendaciones sobre una modalidad.</p>\n</blockquote>\n",
+    "sections": [
+      {
+        "id": "que-permanece-fijo-y-que-puede-cambiar",
+        "title": "Qué permanece fijo y qué puede cambiar",
+        "html": "<p>En una hipoteca <strong>a tipo fijo</strong>, el tipo de interés pactado se mantiene durante la vida del préstamo bajo las condiciones acordadas. En el sistema francés y con las mismas condiciones, la cuota de capital e intereses suele ser constante. Eso no significa que todos los gastos vinculados a la vivienda permanezcan iguales: seguros, tributos y mantenimiento son conceptos distintos.</p>\n<p>En una hipoteca <strong>a tipo variable</strong>, el tipo se revisa conforme al índice, diferencial y calendario indicados en el contrato. El Banco de España explica que el índice más común es el euríbor y que las revisiones suelen ser anuales o semestrales. Cuando cambia el tipo aplicable, la cuota puede subir o bajar; la frecuencia y el cálculo concretos dependen de las condiciones pactadas.</p>\n<p>Una hipoteca <strong>mixta</strong> combina habitualmente una etapa inicial a tipo fijo y una posterior a tipo variable. La duración del primer periodo y la fórmula del segundo varían entre ofertas. Por eso, comparar solo la cuota inicial puede dejar fuera una parte importante del riesgo que se asumirá más adelante.</p>\n"
+      },
+      {
+        "id": "como-funciona-una-revision-variable",
+        "title": "Cómo funciona una revisión variable",
+        "html": "<p>En una fórmula expresada como índice más diferencial, se suma el valor del índice de referencia que corresponda a la fecha contractual y el diferencial pactado. Por ejemplo, con un índice hipotético del 2 % y un diferencial de 1 punto porcentual, el tipo resultante sería del 3 %, antes de considerar otras condiciones aplicables.</p>\n<p>Si en otra revisión el índice hipotético fuera del 3 %, con el mismo diferencial la suma sería del 4 %. Si fuera del 1 %, sería del 2 %. Estos números no describen valores actuales ni predicen revisiones: sirven para mostrar cómo se mueve la fórmula. Que el índice cambie no implica que la cuota se modifique ese mismo día, porque la revisión sigue el calendario contractual.</p>\n<p>El tipo aplicable no determina por sí solo el nuevo importe. Para recalcular la cuota también importan el capital pendiente, el tiempo que queda, el sistema de amortización y las condiciones del contrato. Además, el índice usado en una revisión puede referirse a un periodo anterior al día en que se comunica la cuota. Pide a la entidad el detalle si una revisión no coincide con lo que esperabas.</p>\n"
+      },
+      {
+        "id": "el-tramo-fijo-y-el-tramo-variable-de-una-mixta",
+        "title": "El tramo fijo y el tramo variable de una mixta",
+        "html": "<p>La cuota de una hipoteca mixta puede ser estable durante el periodo inicial y cambiar cuando empieza la etapa variable. Identifica cuántos años dura el tipo fijo, qué tipo se aplica en ese tramo y cómo se calcula el interés después. No presupongas que una oferta con un primer tramo largo tiene necesariamente el menor coste total.</p>\n<p>Para entender la transición, solicita una simulación que muestre el saldo pendiente al finalizar el periodo fijo y los pagos posteriores bajo varias hipótesis del índice. Las cifras posteriores serán escenarios, no una promesa: el índice real en la fecha futura puede ser distinto. Pregunta también si hay condiciones de bonificación que afecten a uno o ambos tramos.</p>\n<p>Compara la duración del tramo fijo con el tiempo que prevés mantener la financiación, pero no bases toda la decisión en vender o cancelar antes de una fecha concreta. Los planes pueden cambiar y una cancelación o modificación puede tener costes y requisitos propios. Revisa esos costes en la documentación de la oferta.</p>\n"
+      },
+      {
+        "id": "cuota-inicial-frente-a-coste-completo",
+        "title": "Cuota inicial frente a coste completo",
+        "html": "<p>Una cuota inicial más baja puede aliviar el presupuesto al principio, pero no indica por sí sola cuál será el total pagado. En una variable o mixta, el coste final depende de futuras revisiones desconocidas. Incluso entre dos tipos fijos, distintos plazos, comisiones o productos vinculados pueden modificar la comparación.</p>\n<p>La <strong>TAE</strong> ofrece una medida anual del coste que incorpora el interés y determinados gastos bajo las hipótesis de cálculo aplicables. Es útil para comparar, pero lee qué incluye y qué queda fuera. En productos variables, la TAE publicada se calcula con hipótesis y no puede anticipar la evolución real del índice.</p>\n<p>El <strong>TIN</strong> describe el tipo nominal de interés; no equivale por sí solo al coste completo. Comprueba también el capital recibido, la duración, el calendario, las comisiones y los gastos asociados. Si una entidad exige contratar productos para obtener una bonificación, anota su coste y las consecuencias de dejar de cumplir los requisitos.</p>\n<table>\n<thead>\n<tr>\n<th>Elemento</th>\n<th>Pregunta para comparar</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Tipo inicial</td>\n<td>¿Qué TIN se aplica al principio y durante cuánto tiempo?</td>\n</tr>\n<tr>\n<td>Revisiones</td>\n<td>¿Qué índice, diferencial y frecuencia aparecen en la oferta?</td>\n</tr>\n<tr>\n<td>Vinculaciones</td>\n<td>¿Qué condiciones reducen el tipo y cuánto cuestan?</td>\n</tr>\n<tr>\n<td>Cuotas</td>\n<td>¿Qué pagos resultan con diferentes hipótesis de interés?</td>\n</tr>\n<tr>\n<td>Coste y liquidez</td>\n<td>¿Qué gastos faltan y qué margen conserva el hogar?</td>\n</tr>\n</tbody></table>\n"
+      },
+      {
+        "id": "como-usar-la-calculadora-sin-confundir-escenarios",
+        "title": "Cómo usar la calculadora sin confundir escenarios",
+        "html": "<p>La <a href=\"/calculadora-hipoteca/\">calculadora de hipoteca</a> permite introducir el precio de la vivienda, la entrada, un tipo anual y un plazo, además de elegir el sistema de amortización. La herramienta resta la entrada al precio para obtener el capital financiado y calcula una proyección con el tipo introducido constante durante todo el periodo.</p>\n<p>Puedes repetir el cálculo con varios tipos hipotéticos manteniendo iguales los demás datos. Esto ayuda a visualizar cómo afecta el interés a una hipoteca simulada desde el inicio. Sin embargo, comparar esas ejecuciones <strong>no reproduce una revisión real</strong>: en una revisión el saldo ya se ha reducido y queda menos plazo que al comienzo.</p>\n<p>La herramienta tampoco cambia automáticamente de un tramo fijo a otro variable ni incorpora futuras bonificaciones o comisiones. Para una oferta mixta o una revisión concreta, pide a la entidad un cuadro que utilice el capital pendiente y el plazo restante en la fecha correspondiente. Identifica siempre las hipótesis y consulta la documentación antes de tomar una decisión.</p>\n"
+      },
+      {
+        "id": "prepara-varios-escenarios-de-presupuesto",
+        "title": "Prepara varios escenarios de presupuesto",
+        "html": "<p>Anota el ingreso disponible del hogar, los gastos esenciales y los pagos que ya tienes comprometidos. Después compara la cuota inicial con una cuota más alta en un escenario hipotético facilitado por la entidad. La diferencia muestra cuánto margen mensual se reduciría, pero no determina por sí sola si una hipoteca es adecuada.</p>\n<p>Incluye en el presupuesto otros costes de la vivienda: comunidad, suministros, tributos, seguros, conservación y reparaciones. Algunos dependen del inmueble y otros de los productos contratados. Si comparas una vivienda con tu situación actual, evita contar como ahorro una partida que seguirá existiendo después de la compra.</p>\n<p>Revisa qué pasaría ante una reducción de ingresos o un gasto inesperado, sin asumir que todos los cambios ocurrirán a la vez ni que ninguno puede ocurrir. Mantener liquidez para imprevistos puede ser importante; la guía sobre <a href=\"/guias/fondo-emergencia-como-calcularlo/\">fondo de emergencia</a> explica una forma de estimar ese margen. No destines automáticamente todo el ahorro disponible a la entrada.</p>\n"
+      },
+      {
+        "id": "bonificaciones-y-productos-asociados",
+        "title": "Bonificaciones y productos asociados",
+        "html": "<p>Algunas ofertas anuncian un tipo menor si se cumplen determinadas condiciones, como domiciliar ingresos o contratar productos adicionales. Comprueba por escrito qué requisitos se aplican, cuánto tiempo duran y qué ocurre si dejas de cumplirlos. Un descuento en el tipo no elimina necesariamente el coste de los servicios asociados.</p>\n<p>Pide el precio de cada producto y analiza si ya dispones de una cobertura equivalente. No sumes dos veces un gasto que ya figure incluido en una medida de coste; pregunta qué conceptos incorpora la TAE y cuáles debes añadir por separado. La comparación debe usar el mismo importe, plazo y fecha, con y sin las condiciones propuestas cuando sea posible.</p>\n<p>Si una oferta combina bonificaciones con interés variable, examina tanto el diferencial aplicable como la posibilidad de perder alguna reducción. Para una hipoteca mixta, verifica en qué tramos se aplican. Las condiciones concretas deben figurar en la documentación y no pueden deducirse solo de un anuncio.</p>\n"
+      },
+      {
+        "id": "antes-de-aceptar-una-oferta",
+        "title": "Antes de aceptar una oferta",
+        "html": "<p>Solicita información personalizada y revisa el documento contractual y precontractual que te entregue la entidad. Confirma la modalidad, el capital, el plazo, el sistema, el tipo inicial, el índice de referencia, el diferencial y las fechas de revisión. Pregunta también por los gastos y las condiciones de amortización anticipada o cambios posteriores.</p>\n<p>La <a href=\"/guias/amortizar-hipoteca-reducir-cuota-o-plazo/\">guía sobre amortizar una hipoteca</a> explica la diferencia entre reducir cuota y plazo. No todas las opciones o costes son iguales para todos los contratos, así que solicita simulaciones para tu caso. La <a href=\"/guias/gastos-comprar-vivienda-ahorro-inicial/\">guía de gastos al comprar vivienda</a> ayuda a separar la entrada de otros importes que pueden ser necesarios.</p>\n<p>No existe una modalidad que sea la mejor para todas las personas. Una fija da mayor previsibilidad sobre el tipo pactado; una variable introduce revisiones; una mixta combina etapas. La comparación responsable consiste en entender los compromisos de cada oferta, sus costes y el margen disponible si las circunstancias cambian.</p>\n"
+      },
+      {
+        "id": "lista-de-comprobacion",
+        "title": "Lista de comprobación",
+        "html": "<ul>\n<li><strong>Iguala los datos:</strong> compara el mismo capital, plazo y sistema de amortización.</li>\n<li><strong>Identifica cada tramo:</strong> anota duración, tipo inicial y fórmula posterior.</li>\n<li><strong>Revisa el calendario:</strong> confirma el índice utilizado y cuándo se revisa.</li>\n<li><strong>Pide escenarios:</strong> compara cuotas con distintas hipótesis, sin tomarlas como predicciones.</li>\n<li><strong>Suma costes:</strong> consulta comisiones y productos asociados sin duplicar partidas.</li>\n<li><strong>Conserva margen:</strong> incluye gastos de vivienda e imprevistos en el presupuesto.</li>\n<li><strong>Lee la documentación:</strong> solicita aclaraciones y condiciones por escrito antes de aceptar.</li>\n</ul>\n<h3>Sobre el autor</h3>\n<blockquote>\n<p><strong>Sobre el autor:</strong> CuentaClara es un proyecto de Mario Galindo, que vive en Murcia, España. Para contactar, proponer una corrección o enviar una sugerencia, escribe a <a href=\"mailto:cuentaclaracalc@gmail.com\">cuentaclaracalc@gmail.com</a>.</p>\n</blockquote>\n<p><strong>Datos revisados: 19 de diciembre de 2026.</strong></p>\n"
+      }
+    ],
+    "headings": [
+      {
+        "id": "que-permanece-fijo-y-que-puede-cambiar",
+        "title": "Qué permanece fijo y qué puede cambiar"
+      },
+      {
+        "id": "como-funciona-una-revision-variable",
+        "title": "Cómo funciona una revisión variable"
+      },
+      {
+        "id": "el-tramo-fijo-y-el-tramo-variable-de-una-mixta",
+        "title": "El tramo fijo y el tramo variable de una mixta"
+      },
+      {
+        "id": "cuota-inicial-frente-a-coste-completo",
+        "title": "Cuota inicial frente a coste completo"
+      },
+      {
+        "id": "como-usar-la-calculadora-sin-confundir-escenarios",
+        "title": "Cómo usar la calculadora sin confundir escenarios"
+      },
+      {
+        "id": "prepara-varios-escenarios-de-presupuesto",
+        "title": "Prepara varios escenarios de presupuesto"
+      },
+      {
+        "id": "bonificaciones-y-productos-asociados",
+        "title": "Bonificaciones y productos asociados"
+      },
+      {
+        "id": "antes-de-aceptar-una-oferta",
+        "title": "Antes de aceptar una oferta"
+      },
+      {
+        "id": "lista-de-comprobacion",
+        "title": "Lista de comprobación"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "¿Qué diferencia hay entre una hipoteca fija y una variable?",
+        "answer": "En una fija el tipo pactado permanece constante; en una variable puede revisarse según el índice y el diferencial establecidos en el contrato. La cuota variable puede subir o bajar."
+      },
+      {
+        "question": "¿Una hipoteca mixta mantiene el mismo interés hasta el final?",
+        "answer": "No necesariamente. Normalmente combina un periodo inicial a tipo fijo con otro variable; revisa la duración y las condiciones de cada tramo."
+      },
+      {
+        "question": "¿El euríbor es lo mismo que el interés final?",
+        "answer": "No. En una fórmula referenciada al euríbor se añade el diferencial pactado y pueden aplicarse otras condiciones del contrato. Revisa el índice y la fecha usados en cada revisión."
+      },
+      {
+        "question": "¿La calculadora reproduce revisiones futuras del euríbor?",
+        "answer": "No. Utiliza el tipo anual que introduces como constante durante todo el plazo; no modela revisiones, bonificaciones cambiantes ni un tramo mixto."
+      }
+    ],
+    "relatedCalculators": [
+      {
+        "label": "Calculadora de hipoteca",
+        "url": "/calculadora-hipoteca/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Banco de España: hipoteca a tipo fijo o variable",
+        "url": "https://clientebancario.bde.es/pcb/es/menu-horizontal/productosservici/financiacion/hipotecas/guia-textual/primerospasoscon/Hipoteca_a_tipo_2ada24e53ab1d51.html"
+      },
+      {
+        "label": "Banco de España: hipoteca a tipo fijo, variable o mixto",
+        "url": "https://clientebancario.bde.es/pcb/en/blog/hipoteca-a-tipo-fijo--variable--mixto%E2%80%A6cuesta-decidir.html"
+      },
+      {
+        "label": "Banco de España: cuidado con el coste de la financiación, TIN y TAE",
+        "url": "https://clientebancario.bde.es/pcb/es/blog/Cuidado_con_el_6edceea38293961.html"
+      }
+    ]
+  },
+  {
     "slug": "amortizar-anticipadamente-prestamo-personal",
     "title": "Amortizar antes un préstamo personal: ahorro, comisión y pasos",
     "summary": "Qué significa devolver antes un préstamo personal, qué conceptos pedir a la entidad y cómo valorar el ahorro frente a la liquidez.",

@@ -11,6 +11,60 @@ export interface GuideSeoData {
 
 export const GUIDE_SEO_DATA: readonly GuideSeoData[] = [
   {
+    "slug": "fondo-emergencia-como-calcularlo",
+    "title": "Fondo de emergencia: cuánto ahorrar y cómo empezar",
+    "summary": "Aprende a calcular un colchón para imprevistos, separar gastos previsibles y elegir una meta adaptada a tu presupuesto.",
+    "author": "Mario Galindo",
+    "updatedAt": "19 de diciembre de 2026",
+    "publishedAtIso": "2026-12-19",
+    "updatedAtIso": "2026-12-19",
+    "faqs": [
+      {
+        "question": "¿Cuánto dinero debe tener un fondo de emergencia?",
+        "answer": "Una referencia habitual es cubrir entre tres y seis meses de gastos esenciales, pero no es una cifra obligatoria. Ajusta la meta a tus ingresos, compromisos y circunstancias."
+      },
+      {
+        "question": "¿El fondo se calcula con el sueldo o con los gastos?",
+        "answer": "Para estimar cuántos meses podrías cubrir, parte de los gastos esenciales mensuales. El sueldo disponible ayuda después a decidir cuánto puedes aportar."
+      },
+      {
+        "question": "¿Debo usar el fondo para una factura anual?",
+        "answer": "Si conoces la factura y puedes prever su vencimiento, puedes ahorrar para ella por separado. El fondo se reserva para necesidades imprevistas o urgentes."
+      },
+      {
+        "question": "¿La calculadora de interés compuesto garantiza la rentabilidad del fondo?",
+        "answer": "No. Proyecta un escenario nominal con una tasa constante introducida por ti; no garantiza rendimientos ni modela la disponibilidad del dinero, impuestos o comisiones."
+      }
+    ]
+  },
+  {
+    "slug": "hipoteca-fija-variable-mixta-como-comparar",
+    "title": "Hipoteca fija, variable o mixta: qué comparar antes de elegir",
+    "summary": "Conoce cómo cambia el interés en cada modalidad, qué implica una revisión y qué datos necesitas para comparar ofertas.",
+    "author": "Mario Galindo",
+    "updatedAt": "19 de diciembre de 2026",
+    "publishedAtIso": "2026-12-19",
+    "updatedAtIso": "2026-12-19",
+    "faqs": [
+      {
+        "question": "¿Qué diferencia hay entre una hipoteca fija y una variable?",
+        "answer": "En una fija el tipo pactado permanece constante; en una variable puede revisarse según el índice y el diferencial establecidos en el contrato. La cuota variable puede subir o bajar."
+      },
+      {
+        "question": "¿Una hipoteca mixta mantiene el mismo interés hasta el final?",
+        "answer": "No necesariamente. Normalmente combina un periodo inicial a tipo fijo con otro variable; revisa la duración y las condiciones de cada tramo."
+      },
+      {
+        "question": "¿El euríbor es lo mismo que el interés final?",
+        "answer": "No. En una fórmula referenciada al euríbor se añade el diferencial pactado y pueden aplicarse otras condiciones del contrato. Revisa el índice y la fecha usados en cada revisión."
+      },
+      {
+        "question": "¿La calculadora reproduce revisiones futuras del euríbor?",
+        "answer": "No. Utiliza el tipo anual que introduces como constante durante todo el plazo; no modela revisiones, bonificaciones cambiantes ni un tramo mixto."
+      }
+    ]
+  },
+  {
     "slug": "amortizar-anticipadamente-prestamo-personal",
     "title": "Amortizar antes un préstamo personal: ahorro, comisión y pasos",
     "summary": "Qué significa devolver antes un préstamo personal, qué conceptos pedir a la entidad y cómo valorar el ahorro frente a la liquidez.",

@@ -21,7 +21,9 @@ describe('GuidePages', () => {
     expect(element.querySelector('.topbar .topbar-meta')?.textContent).toContain('Calculadoras para España');
     expect(element.querySelectorAll('.topbar .topbar-nav a')).toHaveLength(7);
     expect(element.querySelector('h1')?.textContent).toContain('Guías de finanzas personales');
-    expect(element.querySelectorAll('.guide-card')).toHaveLength(12);
+    expect(element.querySelectorAll('.guide-card')).toHaveLength(14);
+    expect(element.querySelector('a[href="/guias/fondo-emergencia-como-calcularlo/"]')).not.toBeNull();
+    expect(element.querySelector('a[href="/guias/hipoteca-fija-variable-mixta-como-comparar/"]')).not.toBeNull();
     expect(element.querySelector('a[href="/guias/cuanto-crece-ahorro-aportaciones-mensuales/"]')).not.toBeNull();
     expect(element.querySelector('a[href="/guias/salario-bruto-neto/"]')).not.toBeNull();
     expect(element.querySelector('a[href="/guias/retencion-irpf-nomina-renta/"]')).not.toBeNull();
@@ -35,6 +37,22 @@ describe('GuidePages', () => {
     expect(element.querySelector('a[href="/guias/rentabilidad-real-ahorro-inflacion-costes/"]')).not.toBeNull();
     expect(element.querySelector('a[href="/guias/amortizar-anticipadamente-prestamo-personal/"]')).not.toBeNull();
     expect(element.querySelector('.guide-card-link')?.textContent?.trim()).toBe('Leer la guía');
+  });
+
+  it('renders the new guides with their questions, sources and calculators', async () => {
+    const harness = await RouterTestingHarness.create();
+    for (const [slug, title, calculator] of [
+      ['fondo-emergencia-como-calcularlo', 'Fondo de emergencia', '/sueldo-neto/'],
+      ['hipoteca-fija-variable-mixta-como-comparar', 'Hipoteca fija, variable o mixta', '/calculadora-hipoteca/']
+    ]) {
+      await harness.navigateByUrl(`/guias/${slug}`);
+      const element = harness.routeNativeElement as HTMLElement;
+      expect(element.querySelector('h1')?.textContent).toContain(title);
+      expect(element.querySelectorAll('.guide-faq details')).toHaveLength(4);
+      expect(element.querySelector(`.guide-links a[href="${calculator}"]`)).not.toBeNull();
+      expect(element.querySelector('.guide-sources a[href^="https://"]')).not.toBeNull();
+      expect(element.querySelectorAll('.guide-toc a').length).toBeGreaterThan(1);
+    }
   });
 
   it('renders all savings scenarios with the engine results', async () => {
